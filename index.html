@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=1440">
 <title>Exit Clearance Case File</title>
 <meta property="og:type" content="website">
 <meta property="og:title" content="Exit Clearance Case File · Juan Fernando">
@@ -18,14 +18,14 @@
    PICTURE: a folder whose checklist ticks itself, a sheet that falls apart, a payroll gate that opens.
    COLOUR and TYPE: paper white, manila folder, ink black; stamp green = cleared, stamp red = overdue. Archivo + IBM Plex.
    LAYOUT: sticky checklist rail on the left that gets stamped as you scroll; each status is a full-height band. */
-:root{color-scheme:light dark;
+:root{color-scheme:light;
   --bg:light-dark(#fbfaf6,#16150f);--paper:light-dark(#ffffff,#1f1d16);--ink:light-dark(#1b1c1f,#f1eee4);
   --muted:light-dark(#5d5f66,#b3ad9c);--line:light-dark(#e4e0d4,#353227);--manila:light-dark(#f2dca9,#4a3d1f);
   --manila-2:light-dark(#e6c67f,#6b572a);--kraft:light-dark(#8a6a2c,#e0bd72);
   --ok:light-dark(#1d7f55,#4fc38d);--ok-soft:light-dark(#dff1e7,#183427);
   --bad:light-dark(#c8322f,#ff6b63);--bad-soft:light-dark(#fbe3e1,#3d1c1a);
   --display:"Archivo",system-ui,sans-serif;--sans:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -453,12 +453,19 @@ footer{font-size:14.5px}
 .has-hand::after{content:"";position:absolute;inset:-5px;border-radius:inherit;border:2px solid var(--kraft);opacity:0;pointer-events:none;animation:chipPulse 1.8s ease-out infinite}
 
 .seg .has-hand::after{border-radius:999px}
+.rotate{display:none}
+html.staged.portrait .rotate{display:flex;position:fixed;left:0;right:0;bottom:6%;flex-direction:column;align-items:center;gap:24px;color:var(--kraft);font:600 46px/1.2 var(--sans);text-align:center;padding:0 80px}
+html.staged.portrait .rotate svg{animation:tilt 2.4s ease-in-out infinite}
+@keyframes tilt{0%,30%{transform:rotate(0)}50%,80%{transform:rotate(-90deg)}100%{transform:rotate(0)}}
+html.staged.portrait body{background:var(--bg)}
+
 @media(prefers-reduced-motion:reduce){.slide.in-fwd,.slide.in-back{animation:none}}
 
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hl{background-size:100% 100%}.stamp{opacity:1;transform:rotate(-14deg)}.bigstamp .stampbox{opacity:1;transform:rotate(-12deg)}.flip .x,.cell s,.fin,.chips .c1,.chips .c2{opacity:0!important}.flip .y,.cell span,.fout,.chips .c3{opacity:1!important}}
 </style>
 </head>
 <body>
+<div class="rotate" aria-hidden="true"><svg viewBox="0 0 48 48" width="120" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="15" y="6" width="18" height="32" rx="3"/><path d="M8 30a16 16 0 0 0 16 12M40 18A16 16 0 0 0 24 6"/><path d="M8 36v-6h6M40 12v6h-6"/></svg><span>Turn your phone sideways for a bigger view</span></div>
 <div class="stage" id="stage">
 <header class="tabsbar"><div class="casechip"><b>Case EC-0001</b><span>Employee 001</span></div><nav class="ftabs" aria-label="Case file sections"><button type="button" class="ftab" data-tab="submitted"><span class="tb"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tl">Submitted</span><i></i></button><button type="button" class="ftab" data-tab="pending"><span class="tb"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tl">Pending</span><i></i></button><button type="button" class="ftab" data-tab="stuck"><span class="tb"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tl">Stuck</span><i></i></button><button type="button" class="ftab" data-tab="progress"><span class="tb"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tl">In progress</span><i></i></button><button type="button" class="ftab" data-tab="approved"><span class="tb"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tl">Approved</span><i></i></button><button type="button" class="ftab" data-tab="closed"><span class="tb"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tl">Closed</span><i></i></button></nav></header>
 <main class="deck" id="deck">
@@ -1024,9 +1031,13 @@ function fitStage(){
   document.documentElement.classList.toggle('staged', staged);
   if (staged){
     let w = SW, h = SH, sc;
-    if (W / H >= SW / SH){ sc = H / SH; w = Math.round(W / sc); } else { sc = W / SW; h = Math.round(H / sc); }
+    let ty = 0;
+    const portrait = H > W;
+    if (portrait){ sc = W / SW; ty = Math.max(0, (H - SH * sc) / 2); }
+    else if (W / H >= SW / SH){ sc = H / SH; w = Math.round(W / sc); } else { sc = W / SW; h = Math.round(H / sc); }
+    document.documentElement.classList.toggle('portrait', portrait);
     stage.style.width = w + 'px'; stage.style.height = h + 'px';
-    stage.style.transform = 'scale(' + sc + ')';
+    stage.style.transform = 'translate(0,' + ty + 'px) scale(' + sc + ')';
   } else { stage.style.transform = ''; stage.style.width = ''; stage.style.height = ''; }
   if (cur >= 0) fitSlide(slides[cur]);
 }
