@@ -194,7 +194,7 @@ details.file[open] summary i::after{content:" ▴"}details.file:not([open]) summ
 /* ---------- 5. Approved ---------- */
 .week{background:var(--paper);border:1.5px solid var(--line);border-radius:16px;padding:clamp(16px,2vw,24px);position:relative}
 .weekhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
-.seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden}
+.seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px}.seg button{position:relative}.seg button:first-child{border-radius:999px 0 0 999px}.seg button:last-child{border-radius:0 999px 999px 0}
 .seg button{min-height:40px;padding:0 18px;border:0;background:transparent;font-weight:600;font-size:14px}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
@@ -395,10 +395,64 @@ html.staged .stage{position:absolute;left:0;top:0;width:1440px;height:860px;tran
 html.staged .tabsbar,html.staged .deck,html.staged .dnav{position:absolute}
 html.staged .deck{top:64px;bottom:60px}
 html.staged .slide{overflow:hidden}
+html.staged .slide>.fit{max-width:1360px;margin-inline:auto}
 html.staged .morehint{display:none}
 .fit{display:flex;flex-direction:column;gap:22px;width:100%}
 .slide.band{gap:0}
 
+#pillars{position:relative}
+.hand{position:absolute;width:46px;right:-10px;z-index:3;pointer-events:none;transition:top .5s cubic-bezier(.3,1.3,.5,1),opacity .3s;animation:tap 1.4s ease-in-out infinite}
+.hand.gone{opacity:0}
+@keyframes tap{0%,100%{transform:translate(0,0)}40%{transform:translate(-6px,-4px)}55%{transform:translate(-4px,2px) scale(.94)}}
+.tapring{opacity:0;transform-box:fill-box;transform-origin:center;animation:tapr 1.4s ease-out infinite}
+@keyframes tapr{0%,50%{opacity:0;transform:scale(.4)}60%{opacity:1}100%{opacity:0;transform:scale(1.8)}}
+.pill:not(.cleared) .st{position:relative}
+.pill:not(.cleared) .st::after{content:"";position:absolute;inset:-4px;border-radius:999px;border:2px solid var(--bad);opacity:0;animation:chipPulse 1.8s ease-out infinite}
+@keyframes chipPulse{0%{opacity:.7;transform:scale(.9)}100%{opacity:0;transform:scale(1.25)}}
+.pill{cursor:pointer}.pill:active{transform:scale(.98)}
+
+.fb{display:grid;gap:14px}
+.fbhead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}.fbhead b{font:700 20px var(--display)}.fbhead span{font-size:15px;color:var(--muted)}
+.fbgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.fbc{background:var(--manila);border-radius:16px;padding:20px 22px;display:grid;gap:8px;align-content:start}
+.fbc svg{width:42px;height:42px;stroke-width:2.2}.fbc .manila{fill:var(--paper)}
+.fbc b{font:800 21px var(--display)}.fbc p{font-size:17px;line-height:1.45}
+@media(max-width:760px){.fbgrid{grid-template-columns:1fr}}
+/* ---------- 4. Readability: larger small text ---------- */
+body{font-size:18px}
+.lead{font-size:clamp(18px,1.4vw,21px)}
+.status{font-size:15px}.hint{font-size:16px}
+.stats span,.res span{font-size:16px}
+.pill b{font-size:18px}.pill span{font-size:16px}.pill .st{font-size:13.5px}
+.pain b{font-size:17.5px}.pain span{font-size:16px}
+.counter span{font-size:16.5px}
+table{font-size:15px}th{font-size:13.5px}
+.sheetbar{font-size:14px}
+.mrow{font-size:16.5px}.mrow small{font-size:14.5px}.mock h3{font-size:20px}.mock p.sub{font-size:16px}.req{font-size:14.5px}
+.chip{font-size:13px}
+.role{font-size:16px}.viewas>span{font-size:14px}
+.ptab b{font-size:17.5px}.ptab span{font-size:15px}
+.vr,.xfile{font-size:15px}.drop{font-size:15.5px}.cell{font-size:16.5px}.lbl{font-size:15px}.case small{font-size:15px}.cal span{font-size:14px}
+.fin,.fout{font-size:16.5px}.pr,.fi{font-size:13.5px}.okmsg{font-size:16.5px}
+.techline{font-size:15.5px}
+.ccard b{font-size:19px}.pro{font-size:16px}.callshead p{font-size:17px}
+.task{font-size:14.5px}.day>b{font-size:13.5px}.total span{font-size:16.5px}
+.app{font-size:15px}.brand small,.abtns span{font-size:13px}.kpi span{font-size:14px}.kpi b{font-size:25px}
+.ecard b,.arow b{font-size:14.5px}.ecard small,.arow small,.aphead small{font-size:13.5px}.ecard em{font-size:12.5px}
+.note2{font-size:14px}.dd,.ok2,.back2{font-size:13.5px}.qdetail{font-size:14px}.tabs2 span{font-size:14px}.srch{font-size:14px}
+.msg p{font-size:14.5px}.msg small{font-size:12.5px}.mp,.dl{font-size:14.5px}
+.real .hint{font-size:15px}
+.contact span:first-child{font-size:14px}.copy{font-size:13px}
+.ftab{font-size:15.5px}.dlabel{font-size:14px}.dctl span{font-size:15px}
+footer{font-size:14.5px}
+.bigstamp small,.cap{font-size:16px}
+
+.apptop{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}.apptop h2{margin-bottom:0}
+.ghand{position:absolute;right:-16px;bottom:-26px;width:36px;height:auto;z-index:6;pointer-events:none;animation:tap 1.4s ease-in-out infinite}
+.has-hand{position:relative}
+.has-hand::after{content:"";position:absolute;inset:-5px;border-radius:inherit;border:2px solid var(--kraft);opacity:0;pointer-events:none;animation:chipPulse 1.8s ease-out infinite}
+
+.seg .has-hand::after{border-radius:999px}
 @media(prefers-reduced-motion:reduce){.slide.in-fwd,.slide.in-back{animation:none}}
 
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hl{background-size:100% 100%}.stamp{opacity:1;transform:rotate(-14deg)}.bigstamp .stampbox{opacity:1;transform:rotate(-12deg)}.flip .x,.cell s,.fin,.chips .c1,.chips .c2{opacity:0!important}.flip .y,.cell span,.fout,.chips .c3{opacity:1!important}}
@@ -474,10 +528,10 @@ html.staged .morehint{display:none}
       <span class="status">Status: pending · 11 sign-offs</span>
       <h2 id="h-pen">Leaving a company takes more paperwork than joining it.</h2>
       <p class="lead">Before an employee's final pay can go out, eleven checkpoints across five units have to sign off. They fall into <strong>three kinds of risk</strong>. Miss one, and it turns into an audit question or a payment held up.</p>
-      <p class="hint">Try it: check each area and watch the final pay.</p>
     </div>
     <div>
       <div class="pillars" id="pillars">
+        <svg class="hand" id="hand" viewBox="0 0 40 46" aria-hidden="true"><path d="M14 22V7a3.5 3.5 0 0 1 7 0v11l2-.5a3.5 3.5 0 0 1 4 2.4l.3 1 1.7-.4a3.4 3.4 0 0 1 4 2.6l.5 2.2c1 4.6.3 9-2.2 12.8L29 42H14.5l-6.8-9.3a3.6 3.6 0 0 1 5.4-4.7L14 29z" fill="var(--paper)" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round"/><circle class="tapring" cx="17.5" cy="6" r="6" fill="none" stroke="var(--kraft)" stroke-width="2"/></svg>
         <button class="pill" type="button" aria-pressed="false">
           <span class="ic"><svg viewBox="0 0 26 26" class="ill" style="stroke-width:2"><rect x="5" y="11" width="16" height="11" rx="2"/><path d="M8 11V8a5 5 0 0 1 10 0v3"/></svg></span>
           <span><b>Access & systems</b><span>Logins, emails and internal tools closed before the last day.</span></span>
@@ -636,15 +690,13 @@ html.staged .morehint{display:none}
 
 <!-- ============ 5. APPROVED ============ -->
 <section class="band slide" id="approved" data-tab="approved" aria-labelledby="h-app">
-  <div>
+  <div class="apptop"><div>
     <span class="status" style="color:var(--ok)">Status: approved · the results</span>
     <h2 id="h-app" class="h2s">Same team. Same 30 people. A very different week.</h2>
-  </div>
+  </div><div class="seg" role="group" aria-label="Portal view"><button type="button" aria-pressed="true" data-v="dash">Dashboard</button><button type="button" aria-pressed="false" data-v="inbox">Inbox</button><button type="button" aria-pressed="false" data-v="loader">Excel loader</button></div></div>
   <div class="real">
-    <div class="weekhead"><b style="font:700 17px var(--display)">The real portal, seen by a unit manager (dummy data)</b>
-      <div class="seg" role="group" aria-label="Portal view"><button type="button" aria-pressed="true" data-v="dash">Dashboard</button><button type="button" aria-pressed="false" data-v="inbox">Inbox</button><button type="button" aria-pressed="false" data-v="loader">Excel loader</button></div></div>
     <div class="browser">
-      <div class="bbar"><span class="dots"><i></i><i></i><i></i></span><span class="url">Exit Clearance Portal · internal web app</span></div>
+      <div class="bbar"><span class="dots"><i></i><i></i><i></i></span><span class="url">Exit Clearance Portal · seen by a unit manager · dummy data</span></div>
       <div class="app" id="app">
         <span class="dummy" style="top:70px;right:12px">DUMMY DATA</span>
         <header class="ahead">
@@ -709,9 +761,13 @@ html.staged .morehint{display:none}
     <div class="res"><b>2 weeks · $0</b><span>from first sketch to live, built solo</span></div>
     <div class="res"><b>300+</b><span>exits cleared through the portal so far</span></div>
   </div>
-  <div class="voice">
-    <div class="av"><svg viewBox="0 0 26 26" width="26" class="ill" style="stroke-width:2"><path d="M5 6h16v11H11l-5 4v-4H5z"/></svg></div>
-    <div><p>The PICs' verdict: the work got easier and faster, and the information they need now comes to them instead of the other way round.</p><small>Summarised from PIC feedback after go-live</small></div>
+  <div class="fb">
+    <div class="fbhead"><b>What PICs told me after go-live</b><span>Paraphrased in my words, from conversations with PICs</span></div>
+    <div class="fbgrid">
+      <div class="fbc"><svg viewBox="0 0 40 40" class="ill" aria-hidden="true"><circle cx="20" cy="20" r="14" class="manila"/><path d="M20 11v9l6 4"/></svg><b>Faster</b><p>Filling in their part takes minutes now, not a dig through a shared sheet.</p></div>
+      <div class="fbc"><svg viewBox="0 0 40 40" class="ill" aria-hidden="true"><path d="M20 6a3 3 0 0 1 3 3v1a9 9 0 0 1 6 8.5V25l3 4H8l3-4v-6.5A9 9 0 0 1 17 10V9a3 3 0 0 1 3-3z" class="manila"/><path d="M17 32a3 3 0 0 0 6 0"/></svg><b>Comes to them</b><p>Reminders and notes reach them, so they no longer have to keep checking.</p></div>
+      <div class="fbc"><svg viewBox="0 0 40 40" class="ill" aria-hidden="true"><rect x="9" y="7" width="22" height="27" rx="3" class="manila"/><path d="M14 15h12M14 21h12M14 27h7"/></svg><b>Easier to follow</b><p>Each PIC sees only their own items, so it's clear what's left to do.</p></div>
+    </div>
   </div>
 </section>
 
@@ -771,7 +827,15 @@ heroLoop();
 /* ---------- Pending: clear the three areas ---------- */
 const pills = [...document.querySelectorAll('.pill')];
 const gate = document.getElementById('gate'), gateTxt = document.getElementById('gateTxt');
+const hand = document.getElementById('hand');
+function placeHand(){
+  const next = pills.find(p=>!p.classList.contains('cleared'));
+  if (!next){ hand.classList.add('gone'); return; }
+  hand.classList.remove('gone'); hand.style.top = (next.offsetTop + next.offsetHeight/2 - 12) + 'px';
+}
+function resetPills(){ pills.forEach(p=>{ p.classList.remove('cleared'); p.setAttribute('aria-pressed', false); p.querySelector('.st').textContent = 'To check'; }); gateRender(); }
 function gateRender(){
+  placeHand();
   const n = pills.filter(p=>p.classList.contains('cleared')).length;
   gate.classList.toggle('open', n === 3);
   gateTxt.textContent = n === 3 ? 'Released · 3 / 3 cleared' : 'On hold · ' + n + ' / 3 cleared';
@@ -782,6 +846,14 @@ pills.forEach(p=>p.addEventListener('click',()=>{
   p.querySelector('.st').textContent = on ? 'Cleared' : 'To check';
   gateRender();
 }));
+
+
+/* ---------- Guide hand: shows what can be clicked ---------- */
+const HAND_SVG = '<svg class="ghand" viewBox="0 0 40 46" aria-hidden="true"><path d="M14 22V7a3.5 3.5 0 0 1 7 0v11l2-.5a3.5 3.5 0 0 1 4 2.4l.3 1 1.7-.4a3.4 3.4 0 0 1 4 2.6l.5 2.2c1 4.6.3 9-2.2 12.8L29 42H14.5l-6.8-9.3a3.6 3.6 0 0 1 5.4-4.7L14 29z" fill="var(--paper)" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round"/><circle class="tapring" cx="17.5" cy="6" r="6" fill="none" stroke="var(--kraft)" stroke-width="2"/></svg>';
+function refit(){ try { fitSlide(slides[cur]); } catch(e){} }
+function addHand(el){ if (!el || el.querySelector('.ghand')) return; el.classList.add('has-hand'); el.insertAdjacentHTML('beforeend', HAND_SVG); }
+function dropHand(el){ if (!el) return; el.classList.remove('has-hand'); el.querySelectorAll('.ghand').forEach(h=>h.remove()); }
+function dropHands(scope){ scope.querySelectorAll('.has-hand').forEach(dropHand); }
 
 /* ---------- Stuck: the spreadsheet falls apart ---------- */
 const base = [
@@ -814,7 +886,15 @@ function count(to){
 const healBtn = document.getElementById('healBtn'), cta = document.getElementById('cta');
 const counterBox = document.getElementById('counterBox'), missedTxt = document.getElementById('missedTxt');
 const MISS_TXT = missedTxt.textContent;
+const playBtn = document.getElementById('play');
+function resetStuck(){
+  timers.forEach(clearTimeout); timers = []; drawSheet(); missed.textContent = '0';
+  healBtn.hidden = true; cta.hidden = true; counterBox.classList.remove('good'); missedTxt.textContent = MISS_TXT;
+  pains.forEach(p=>p.classList.remove('lit','fixed')); tag.style.opacity = 0;
+  dropHand(healBtn); addHand(playBtn); refit();
+}
 function play(){
+  dropHand(playBtn); dropHand(healBtn);
   timers.forEach(clearTimeout); timers = []; drawSheet(); missed.textContent = '0';
   healBtn.hidden = true; cta.hidden = true; counterBox.classList.remove('good'); missedTxt.textContent = MISS_TXT;
   pains.forEach(p=>p.classList.remove('lit','fixed')); tag.style.opacity = 0;
@@ -824,9 +904,10 @@ function play(){
   at(3500,()=>{ moveTag(3,5,'PIC 07 is editing'); });
   at(4300,()=>{ const c = cell(3,5); c.classList.add('err'); c.textContent = '—'; moveTag(2,6,'PIC 19 is editing'); tb.rows[2].classList.add('shift'); pains[2].classList.add('lit'); count(9); });
   at(5600,()=>{ tag.style.opacity = 0; [1,4].forEach(r=>{ const c = cell(r,2); c.classList.add('err'); c.textContent += ' · overdue'; }); pains[3].classList.add('lit'); count(12); });
-  at(6900,()=>{ healBtn.hidden = false; });
+  at(6900,()=>{ healBtn.hidden = false; addHand(healBtn); refit(); });
 }
 function heal(){
+  dropHand(healBtn); setTimeout(refit, 2700);
   timers.forEach(clearTimeout); timers = []; healBtn.hidden = true;
   const fix = (r,c,txt)=>{ const td = cell(r,c); td.classList.remove('err','flash'); td.classList.add('healed'); td.textContent = txt; };
   at(0,   ()=>{ fix(0,0,'001045'); pains[0].classList.replace('lit','fixed'); });
@@ -863,7 +944,7 @@ const views = {
 };
 const roleBtns = [...document.querySelectorAll('.role')];
 function showRole(r){ setTimeout(()=>{ if (typeof fitSlide === 'function' && slides[cur]) fitSlide(slides[cur]); }, 0); mock.innerHTML = badge + views[r]; mock.classList.remove('swap'); void mock.offsetWidth; mock.classList.add('swap'); roleBtns.forEach(b=>b.setAttribute('aria-pressed', b.dataset.r === r)); }
-roleBtns.forEach(b=>b.addEventListener('click',()=>showRole(b.dataset.r)));
+roleBtns.forEach(b=>b.addEventListener('click',()=>{ dropHands(document.getElementById('roles')); showRole(b.dataset.r); }));
 showRole('staff');
 
 
@@ -895,7 +976,15 @@ function showView(v){
   segV.forEach(b=>b.setAttribute('aria-pressed', b.dataset.v === v));
   mInbox.hidden = v !== 'inbox'; mLoader.hidden = v !== 'loader';
 }
-segV.forEach(b=>b.addEventListener('click',()=>showView(b.dataset.v)));
+segV.forEach(b=>b.addEventListener('click',()=>{ segV.forEach(dropHand); showView(b.dataset.v); }));
+function resetPortal(){
+  showView('dash');
+  document.querySelectorAll('.arow').forEach(r=>r.classList.remove('appr','sent'));
+  document.querySelectorAll('.ok2').forEach(b=>{ b.classList.remove('done2'); });
+  document.querySelectorAll('.back2').forEach(b=>{ b.classList.remove('done3'); b.textContent = '↺ Send back'; });
+  apall.textContent = 'Approve all (8)';
+  addHand(segV.find(b=>b.dataset.v === 'inbox'));
+}
 [mInbox,mLoader].forEach(m=>m.addEventListener('click',e=>{ if (e.target === m) showView('dash'); }));
 const apall = document.getElementById('apall');
 function approveRow(btn){ btn.classList.add('done2'); btn.closest('.arow').classList.add('appr'); }
@@ -914,7 +1003,7 @@ function showWeek(w){
   total.innerHTML = w === 'before' ? '≈ 6 hours <span>of manual work, every week</span>' : '≈ 3 minutes <span>of hands-on work. The portal does the rest.</span>';
   document.querySelectorAll('[data-w]').forEach(b=>b.setAttribute('aria-pressed', b.dataset.w === w));
 }
-document.querySelectorAll('[data-w]').forEach(b=>b.addEventListener('click',()=>showWeek(b.dataset.w)));
+document.querySelectorAll('[data-w]').forEach(b=>b.addEventListener('click',()=>{ document.querySelectorAll('[data-w]').forEach(dropHand); showWeek(b.dataset.w); }));
 showWeek('before');
 
 
@@ -933,8 +1022,12 @@ const stage = document.getElementById('stage'), SW = 1440, SH = 860;
 function fitStage(){
   const W = innerWidth, H = innerHeight, staged = W >= 1000 && H >= 560;
   document.documentElement.classList.toggle('staged', staged);
-  if (staged){ const sc = Math.min(W / SW, H / SH); stage.style.transform = 'translate(' + ((W - SW*sc)/2) + 'px,' + ((H - SH*sc)/2) + 'px) scale(' + sc + ')'; }
-  else stage.style.transform = '';
+  if (staged){
+    let w = SW, h = SH, sc;
+    if (W / H >= SW / SH){ sc = H / SH; w = Math.round(W / sc); } else { sc = W / SW; h = Math.round(H / sc); }
+    stage.style.width = w + 'px'; stage.style.height = h + 'px';
+    stage.style.transform = 'scale(' + sc + ')';
+  } else { stage.style.transform = ''; stage.style.width = ''; stage.style.height = ''; }
   if (cur >= 0) fitSlide(slides[cur]);
 }
 function fitSlide(sl){
@@ -967,7 +1060,11 @@ function go(i, dir){
   counter.textContent = pad(i+1) + ' / ' + pad(slides.length);
   prevBtn.disabled = i === 0; nextBtn.disabled = i === slides.length - 1;
   try { history.replaceState(null, '', '#' + sl.id); } catch(e){}
-  if (sl.id === 'stuck' && !autoPlayed){ autoPlayed = true; setTimeout(play, 600); }
+  if (sl.id === 'pending'){ resetPills(); }
+  if (sl.id === 'stuck') resetStuck();
+  if (sl.id === 'progress'){ showRole('staff'); dropHands(document.getElementById('roles')); addHand(roleBtns.find(b=>b.dataset.r === 'mgr')); }
+  if (sl.id === 'approved') resetPortal();
+  if (sl.id === 'approved-week'){ showWeek('before'); addHand(document.querySelector('[data-w="after"]')); }
   if (sl.id === 'closed'){ const bs = document.getElementById('bigstamp'); bs.classList.remove('on'); void bs.offsetWidth; bs.classList.add('on'); }
   ftabs[ti].scrollIntoView({block:'nearest', inline:'nearest'});
   checkMore();
