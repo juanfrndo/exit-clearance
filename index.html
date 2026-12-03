@@ -657,6 +657,146 @@ html{scroll-behavior:smooth;scroll-padding-top:120px}
 .day{min-height:110px}
 .ct7 div{width:min(420px,100%)}.ct7 a{white-space:nowrap}@media(max-width:480px){.ct7 a{white-space:normal}}
 :root{color-scheme:light}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+
+/* ================= PHONE VIEW ================= */
+#mdeck,#mdots,#mbar{display:none}
+@media(max-width:760px){
+ body.md .top5,body.md main,body.md footer.foot5{display:none!important}
+ body.md{overflow:hidden;background:var(--bg)}
+ body.md #mdeck{display:block;position:fixed;inset:0;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;z-index:40}
+ body.md #mdots{display:flex;position:fixed;right:6px;top:50%;transform:translateY(-50%);flex-direction:column;gap:5px;z-index:45;pointer-events:none}
+ #mdots i{width:4px;height:4px;border-radius:50%;background:rgba(27,28,31,.25);transition:.3s}#mdots i.on{height:14px;border-radius:2px;background:var(--kraft)}
+ body.md.dark #mdots i{background:rgba(255,255,255,.3)}body.md.dark #mdots i.on{background:#f2dca9}
+ body.md #mbar{display:block;position:fixed;left:0;right:0;top:0;height:3px;z-index:45}#mbar i{display:block;height:100%;width:0;background:var(--kraft);transition:width .4s}
+ .ms{height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;padding:calc(22px + env(safe-area-inset-top)) 22px calc(22px + env(safe-area-inset-bottom));overflow:hidden;position:relative}
+ .ms.paper{background:var(--paper)}.ms.bad{background:#fbefed}.ms.good{background:#edf6f0}.ms.pay{background:#fbf3e2}.ms.ink{background:#1b1c1f;color:#f6f3ea}
+ .mhead{flex:none}
+ .mkick{display:block;font:600 12.5px var(--mono);color:var(--kraft);margin-bottom:8px}
+ .bad .mkick{color:var(--bad)}.good .mkick{color:var(--ok)}.ink .mkick{color:#f2dca9}
+ .mtitle{font:900 clamp(26px,7.4vw,32px)/1.08 var(--display);letter-spacing:-.01em}
+ .mbody{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;padding:min(5vh,40px) 0 4px}
+ .mfit{display:flex;flex-direction:column;gap:12px;transform-origin:top center}
+ .msub{font-size:15.5px;color:var(--muted);line-height:1.45}.msub b{color:var(--ink)}
+ .mtech{font-size:13px;color:var(--muted);line-height:1.45}
+ .mi{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--manila);flex:none}
+ .mi svg{width:22px;height:22px;fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+ .mbtn{min-height:48px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font-weight:700;font-size:16px}
+ .mcode{align-self:flex-start;min-height:38px;padding:0 14px;border-radius:10px;border:0;background:#1b1c1f;color:#f6f3ea;font:600 12.5px var(--mono)}
+ .mcodes{display:flex;gap:8px}
+ .mseg{display:flex;background:rgba(27,28,31,.06);border-radius:999px;padding:4px;gap:4px}
+ .mseg button{flex:1;min-height:40px;border:0;border-radius:999px;background:transparent;font:600 14.5px var(--sans);color:var(--ink)}
+ .mseg button.on{background:var(--ink);color:var(--bg)}.mseg i{font-style:normal;font-size:11px;background:var(--bad);color:#fff;border-radius:999px;padding:1px 6px;margin-left:3px}
+ .mseg button.nudge{animation:nudge 1.6s ease-in-out infinite}@keyframes nudge{50%{box-shadow:0 0 0 3px var(--kraft)}}
+ /* cover */
+ .cover{justify-content:center;align-items:center;text-align:center;gap:22px;background:var(--bg)}
+ .mwho{font-size:13.5px;color:var(--muted);line-height:1.45}.mwho b{display:block;color:var(--ink);font:800 17px var(--display)}
+ .mq{display:flex;flex-direction:column;align-items:center;gap:4px}
+ .mqb{padding:14px 22px;border-radius:20px;font:900 clamp(34px,10vw,42px)/1 var(--display);text-align:left}
+ .mqb small{display:block;font:600 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+ .mqb.bad{background:#fbe3e1;color:#9e2522;transform:rotate(-2deg);border-bottom-left-radius:4px}.mqb.bad small{color:#c8322f}
+ .mqb.good{background:#dcefe5;color:var(--ok);transform:rotate(1.5deg);border-bottom-right-radius:4px}
+ #mAsk{display:inline-block;transition:opacity .3s,transform .3s}#mAsk.out{opacity:0;transform:translateY(-6px)}
+ .mqa{font:800 20px var(--display);font-style:normal;color:var(--muted)}
+ .mlead{font-size:17px;line-height:1.5;color:var(--muted);max-width:22em}.mlead b{color:var(--ink)}
+ .ink .mlead{color:#c9c5b8}.ink .mlead b{color:#fff}
+ .mswipe{position:absolute;left:0;right:0;bottom:calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;font:600 12.5px var(--mono);color:var(--muted);animation:mup 1.6s ease-in-out infinite}
+ .mswipe i{font-style:normal;font-size:20px}@keyframes mup{50%{transform:translateY(-8px)}}
+ /* numbers */
+ .mnum{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+ .mnum div{background:#26272b;border-radius:18px;padding:18px 16px;min-height:132px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px}
+ .mnum b{font:900 24px/1.08 var(--display);color:#fff}.mnum b.g{color:#7fd3a6}.mnum span{font-size:14px;color:#b9b5a8;line-height:1.35}
+ /* journey */
+ .ms .sstage{display:flex!important;flex-direction:column;gap:10px!important;min-height:0!important;padding:0!important}
+ .ms .mapcard{padding:30px 6px 58px!important;min-height:0!important}
+ .ms .mapcard svg.vmap{height:min(42svh,380px)!important}
+ .ms .scap{padding:12px 14px}.ms .scap h2{font-size:19px}.ms .scap p{font-size:14px}
+ /* risks */
+ .mrisk{display:flex;flex-direction:column;gap:10px}
+ .mr{display:flex;align-items:center;gap:12px;text-align:left;padding:12px;border-radius:16px;border:1.5px solid var(--line);background:#fff;transition:.25s}
+ .mrt{flex:1;display:flex;flex-direction:column;gap:2px}.mrt b{font-size:16px}.mrt small{font-size:13.5px;color:var(--muted)}
+ .mr em{font:600 12px var(--mono);font-style:normal;padding:6px 10px;border-radius:999px;background:var(--bad-soft);color:var(--bad);white-space:nowrap;animation:stp 1.6s ease-in-out infinite}
+ @keyframes stp{50%{box-shadow:0 0 0 5px rgba(200,50,47,.15)}}
+ .mr.ok{border-color:var(--ok);background:#f3faf6}.mr.ok em{background:var(--ok-soft);color:var(--ok);animation:none}.mr.ok .mi{background:#cfe9da}
+ .mgate{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px}
+ .mgl{display:flex;justify-content:space-between;gap:8px;font:600 12.5px var(--mono)}.mgl span{color:var(--muted)}.mgl b{color:var(--bad)}
+ .mgbar{height:10px;border-radius:6px;background:var(--line);margin-top:10px;overflow:hidden}.mgbar i{display:block;height:100%;width:0;background:var(--ok);transition:width .5s}
+ .mgate.open .mgl b{color:var(--ok)}
+ /* maze */
+ .mcnt{display:flex;align-items:baseline;gap:10px}.mcnt b{font:900 52px/1 var(--display);color:var(--bad);min-width:1.3em}.mcnt span{font-size:15px;color:var(--muted)}
+ .msheet{background:#fff;border:1.5px solid var(--line);border-radius:14px;overflow:hidden}
+ .msh{display:flex;justify-content:space-between;align-items:center;padding:9px 12px;font:500 11.5px var(--mono);color:var(--muted);border-bottom:1px solid var(--line)}
+ .msh em,.mapph em{font-style:normal;font:600 10px var(--mono);color:var(--bad);border:1px dashed var(--bad);border-radius:4px;padding:2px 5px}
+ .msheet table{width:100%;min-width:0;border-collapse:collapse;font:500 14px var(--mono)}
+ .msheet th,.msheet td{border:0;border-bottom:1px solid var(--line);padding:9px 8px;white-space:nowrap;text-align:left}
+ .msheet th{font-size:11.5px;color:var(--muted);background:var(--bg)}
+ .msheet th:nth-child(2),.msheet td:nth-child(2){display:table-cell!important}
+ .msheet td.hit{background:var(--bad-soft);color:var(--bad);font-weight:600}
+ .mnote{font-size:14px;color:var(--muted);min-height:2.6em}
+ /* where it broke */
+ .mgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .mt{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:6px;min-height:128px}
+ .mt b{font:800 16.5px/1.2 var(--display)}.mt span{font-size:14px;color:var(--muted);line-height:1.4}
+ /* roles */
+ .mphone{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:16px;min-height:300px;display:flex;flex-direction:column;gap:10px;animation:mfade .3s ease}
+ @keyframes mfade{from{opacity:0;transform:translateY(6px)}}
+ @keyframes mshow{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+ .mphone h4{font:800 17px var(--display)}.mphone .s{font-size:13.5px;color:var(--muted);margin-top:-6px}
+ .mxrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 12px;border:1px solid var(--line);border-radius:12px;font-size:15px}
+ .mxrow small{display:block;font-size:12.5px;color:var(--muted)}
+ .mtag{font:600 12px var(--mono);padding:4px 9px;border-radius:999px;white-space:nowrap}.mtag.y{background:var(--ok-soft);color:var(--ok)}.mtag.n{background:var(--bad-soft);color:var(--bad)}
+ .mxrow button{min-height:34px;padding:0 12px;border-radius:999px;border:1.5px solid var(--ok);background:#fff;color:var(--ok);font-weight:700;font-size:13.5px}
+ .mxrow button.done{background:var(--ok);color:#fff}
+ .mwarn{font-size:13.5px;color:var(--bad)}
+ .mbarrow{display:grid;grid-template-columns:54px 1fr 40px;align-items:center;gap:10px;font-size:14px}
+ .mbarrow i{height:9px;border-radius:5px;background:var(--line);overflow:hidden}.mbarrow i b{display:block;height:100%;background:var(--ok)}
+ .mbarrow span:last-child{font:600 12.5px var(--mono);text-align:right;color:var(--muted)}
+ /* four things */
+ .m4{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .m4 button{display:flex;align-items:center;gap:10px;text-align:left;padding:10px;border-radius:14px;border:1.5px solid var(--line);background:#fff;min-height:64px}
+ .m4 button b{font-size:14px;line-height:1.25}.m4 button .mi{width:34px;height:34px;border-radius:10px}.m4 button .mi svg{width:19px;height:19px}
+ .m4 button.on{border-color:var(--ok);background:#f3faf6;box-shadow:0 0 0 2px var(--ok) inset}
+ .m4s{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px;min-height:196px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+ .m4s .ln{display:flex;justify-content:space-between;align-items:center;gap:8px;font:500 13.5px var(--mono);padding:8px 10px;border-radius:10px;background:var(--bg);opacity:0;animation:mshow .35s ease forwards}
+ .m4s .ln s{color:var(--bad)}.m4s .ln b{color:var(--ok)}
+ .m4s .big{font:900 22px var(--display)}.m4s .mxcap{font-size:13.5px;color:var(--muted)}
+ .m4s .prog{height:10px;border-radius:6px;background:var(--line);overflow:hidden}.m4s .prog i{display:block;height:100%;width:0;background:var(--ok);animation:mgrow 1.6s ease forwards}
+ @keyframes mgrow{to{width:100%}}
+ .m4s .pf{font-size:13.5px;line-height:1.4;padding:8px 10px;border-radius:10px;background:var(--bg);opacity:0;animation:mshow .35s ease forwards}.m4s .pf b{color:var(--ok)}
+ /* calls */
+ .mcalls{display:flex;flex-direction:column;gap:10px}
+ .mc{display:flex;gap:12px;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px}
+ .mc b{display:block;font:800 16px/1.25 var(--display)}.mc small{display:block;font-size:13.5px;color:var(--ok);font-weight:600;margin-top:4px}
+ /* portal */
+ .mapp{background:#fff;border:1.5px solid var(--line);border-radius:16px;overflow:hidden}
+ .mapph{display:flex;justify-content:space-between;align-items:center;padding:11px 14px;background:#3d4a5c;color:#fff;font-size:15px}
+ .mapph em{color:#ffd9d6;border-color:#ffd9d6}
+ .mappb{padding:12px;display:flex;flex-direction:column;gap:9px;min-height:300px;animation:mfade .3s ease}
+ .mstats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+ .mstats div{border:1px solid var(--line);border-radius:10px;padding:8px}.mstats b{display:block;font:800 20px var(--display)}.mstats span{font-size:11.5px;color:var(--muted);line-height:1.2;display:block}
+ .mstats div.mxhl{border-color:#e0a246;background:#fff7e8}.mstats div.mxhl b,.mstats div.mxhl span{color:#b26b00}
+ .mmsg{border:1px solid var(--line);border-radius:12px;padding:11px 12px;font-size:14px;line-height:1.45}.mmsg small{display:block;font:600 11.5px var(--mono);color:var(--muted);margin-bottom:4px}
+ .mfile{display:flex;align-items:center;gap:8px;font:500 13.5px var(--mono)}.mfile i{font-style:normal;background:#1d7f55;color:#fff;font-size:10.5px;padding:3px 6px;border-radius:5px}
+ .mdrop{border:1.5px dashed #d8b46a;border-radius:12px;padding:12px;text-align:center;font-size:14px;color:#8a6a2a}
+ /* week */
+ .mweek{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:6px 14px}
+ .mday{display:flex;align-items:center;gap:8px;padding:9px 0;border-bottom:1px dashed var(--line);min-height:50px;flex-wrap:wrap}.mday:last-child{border:0}
+ .mday>b{width:38px;font:600 12.5px var(--mono);color:var(--muted)}
+ .mday span{font-size:13px;padding:5px 8px;border-radius:8px;background:var(--bad-soft);color:var(--bad);animation:mfade .3s ease both}
+ .mday span.g{background:var(--ok-soft);color:var(--ok)}
+ .mtot{font-size:15px;color:var(--muted)}.mtot b{font:900 24px var(--display);color:var(--ink)}
+ /* PICs */
+ .mfb{display:flex;flex-direction:column;gap:10px}
+ .mfb div{display:flex;gap:12px;align-items:center;background:#f2dca9;border-radius:16px;padding:16px}
+ .mfb .mi{background:#fff8e6}.mfb p{font-size:15px;line-height:1.4}.mfb p b{display:block;font:800 18px var(--display)}
+ /* closing */
+ .end{justify-content:center;align-items:center;text-align:center;gap:16px}
+ .mend{font:900 clamp(34px,10vw,42px)/1.05 var(--display);color:#fff}.mend span{display:block;color:#7fd3a6;font-size:.7em;margin-top:6px;white-space:nowrap}
+ .mct{display:flex;flex-direction:column;gap:10px;width:100%}
+ .mct a{display:block;text-align:left;background:#26272b;border-radius:14px;padding:12px 16px;color:#fff;text-decoration:none;font:700 16.5px var(--display);user-select:text;-webkit-user-select:text;overflow-wrap:anywhere}
+ .mct small{display:block;font:500 12px var(--mono);color:#b9b5a8;margin-bottom:3px}
+ .mtop{min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid #f6f3ea;background:transparent;color:#f6f3ea;font-weight:700}
+ .mfine{font-size:12px;color:#8d897d;max-width:26em}
+}
 </style>
 </head>
 <body>
@@ -922,6 +1062,39 @@ html{scroll-behavior:smooth;scroll-padding-top:120px}
   </div>
 </section>
 </main>
+<div id="mdeck" aria-label="Case study, phone view"><section class="ms cover" data-n="1">
+  <span class="mwho"><b>Juan Fernando</b>HC People Data Operations · Bank Sinarmas</span>
+  <div class="mq"><div class="mqb bad"><small>Before</small><span id="mAsk">Any update?</span></div><i class="mqa">↓</i><div class="mqb good"><small>After</small><span>It's done.</span></div></div>
+  <p class="mlead">When someone resigns, <b>5 teams</b> must sign off before the final salary goes out. I built the portal that gets it done <b>without anyone chasing anyone</b>.</p>
+  <div class="mswipe"><i>↑</i><span>Swipe up</span></div>
+</section><section class="ms ink" data-n="2"><header class="mhead"><span class="mkick">At a glance</span><h2 class="mtitle">What changed</h2></header><div class="mbody"><div class="mfit"><div class="mnum">
+  <div><b>6 h → 3 min</b><span>weekly data updates</span></div>
+  <div><b class="g">10–15 → rare</b><span>slipped follow-ups per cycle</span></div>
+  <div><b>Hundreds</b><span>of exits handled</span></div>
+  <div><b>2 weeks · $0</b><span>to build, solo</span></div></div></div></div></section><section class="ms paper" data-n="3"><header class="mhead"><span class="mkick">Follow one file</span><h2 class="mtitle">Watch it travel</h2></header><div class="mbody"><div class="mfit"><div data-take="#sstage"></div></div></div></section><section class="ms paper" data-n="4"><header class="mhead"><span class="mkick">Stop 1 of 6 · Why it matters</span><h2 class="mtitle">Leaving takes more sign-offs than joining.</h2></header><div class="mbody"><div class="mfit"><p class="msub">11 checkpoints across 5 teams, in 3 kinds of risk. <b>Tap each one.</b></p><div class="mrisk"><button type="button" class="mr"><span class="mi"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span class="mrt"><b>Access &amp; systems</b><small>Logins and tools closed</small></span><em>To check</em></button><button type="button" class="mr"><span class="mi"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg></span><span class="mrt"><b>Company assets</b><small>Laptop and ID card returned</small></span><em>To check</em></button><button type="button" class="mr"><span class="mi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v12"/></svg></span><span class="mrt"><b>Money &amp; benefits</b><small>Loans and advances settled</small></span><em>To check</em></button></div><div class="mgate" id="mGate"><div class="mgl"><span>Final pay · Employee 001</span><b id="mGateTxt">On hold · 0 / 3</b></div><div class="mgbar"><i></i></div></div></div></div></section><section class="ms bad" data-n="5"><header class="mhead"><span class="mkick">Stop 2 of 6 · The maze</span><h2 class="mtitle">One shared sheet. A lot of chasing.</h2></header><div class="mbody"><div class="mfit">
+  <div class="mcnt"><b id="mCnt">0</b><span>follow-ups slipped this cycle</span></div>
+  <div class="msheet"><div class="msh"><span>clearance_tracker_FINAL_v7.xlsx</span><em>DUMMY</em></div>
+   <table><thead><tr><th>ID</th><th>Last day</th><th>A</th><th>B</th><th>C</th></tr></thead><tbody>
+    <tr><td data-k="id">001045</td><td>31-Dec</td><td>✓</td><td>✓</td><td>–</td></tr>
+    <tr><td>000872</td><td>03-Jan</td><td data-k="na">✓</td><td>–</td><td>✓</td></tr>
+    <tr><td>002310</td><td data-k="date">05-Jan</td><td>–</td><td>✓</td><td>✓</td></tr>
+    <tr><td>000415</td><td>07-Jan</td><td>✓</td><td data-k="ow">✓</td><td>–</td></tr></tbody></table></div>
+  <button type="button" class="mbtn" id="mPlay">▶ Watch a normal week</button>
+  <p class="mnote" id="mMazeNote">Each slip is a person whose last pay might be wrong.</p></div></div></section><section class="ms bad" data-n="6"><header class="mhead"><span class="mkick">Stop 2 of 6 · The maze</span><h2 class="mtitle">Where it kept breaking</h2></header><div class="mbody"><div class="mfit"><div class="mgrid"><div class="mt"><b>IDs lose their zeros</b><span>001045 quietly becomes 1045.</span></div><div class="mt"><b>Lookups turn #N/A</b><span>A fresh HR pull and half a column stops matching.</span></div><div class="mt"><b>Everyone in one file</b><span>Edits clash and overwrite each other.</span></div><div class="mt"><b>Dates slip by</b><span>No flag, so no one follows up.</span></div></div><button class="mcode" type="button" data-code="sync">&lt;/&gt; View code: how the data cleans itself</button></div></div></section><section class="ms good" data-n="7"><header class="mhead"><span class="mkick">Stop 3 of 6 · The new route</span><h2 class="mtitle">Everyone sees only their part.</h2></header><div class="mbody"><div class="mfit">
+  <div class="mseg" id="mRoles"><button type="button" data-r="staff" class="on">Unit staff</button><button type="button" data-r="mgr">Manager</button><button type="button" data-r="admin">Admin</button></div>
+  <div class="mphone" id="mRoleCard"></div></div></div></section><section class="ms good" data-n="8"><header class="mhead"><span class="mkick">Stop 3 of 6 · The new route</span><h2 class="mtitle">Four things that changed the job</h2></header><div class="mbody"><div class="mfit"><div class="m4" id="m4"><button type="button" data-t="0" class=on><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></span><b>One upload, not 6 hours</b></button><button type="button" data-t="1"><span class="mi"><svg viewBox="0 0 24 24"><path d="M20 7a8 8 0 0 0-14-2L4 7M4 3v4h4M4 17a8 8 0 0 0 14 2l2-2M20 21v-4h-4"/></svg></span><b>Data that tidies itself</b></button><button type="button" data-t="2"><span class="mi"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span><b>Reminders do the chasing</b></button><button type="button" data-t="3"><span class="mi"><svg viewBox="0 0 24 24"><path d="M14.5 5.5a4 4 0 0 0 4.9 4.9L21 12l-9 9-3-3 9-9-1.6-1.6a4 4 0 0 0-4.9-4.9l3 3-2 2-3-3"/></svg></span><b>Fixes from going live</b></button></div><div class="m4s" id="m4s"></div><div class="mcodes"><button class="mcode" type="button" data-code="save">&lt;/&gt; auto-save</button><button class="mcode" type="button" data-code="remind">&lt;/&gt; reminders</button></div></div></div></section><section class="ms good" data-n="9"><header class="mhead"><span class="mkick">Stop 3 of 6 · The new route</span><h2 class="mtitle">The part no tool could do for me</h2></header><div class="mbody"><div class="mfit"><p class="msub">Rules I set from how the teams actually work.</p><div class="mcalls"><div class="mc"><span class="mi"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><div><b>Each unit sees only its own part</b><small>✓ No more overwriting each other</small></div></div><div class="mc"><span class="mi"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><path d="M9.5 16l2 2 3.5-4"/></svg></span><div><b>Locks only after the manager signs</b><small>✓ Staff can still add notes until then</small></div></div><div class="mc"><span class="mi"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><div><b>A "No" always needs a reason</b><small>✓ Every open item comes with a reason</small></div></div></div><p class="mtech">Built with Google Apps Script, Sheets, Gmail and SheetJS. No servers, no new licences.</p></div></div></section><section class="ms paper" data-n="10"><header class="mhead"><span class="mkick">Stop 4 of 6 · The portal</span><h2 class="mtitle">What a manager sees</h2></header><div class="mbody"><div class="mfit">
+  <div class="mseg" id="mTabs"><button type="button" data-v="dash" class="on">Dashboard</button><button type="button" data-v="inbox">Inbox <i>2</i></button><button type="button" data-v="load">Loader</button></div>
+  <div class="mapp"><div class="mapph"><b>Exit Clearance Portal</b><em>DUMMY DATA</em></div><div class="mappb" id="mApp"></div></div>
+  <p class="mtech">A recreation: the features are real, the names and numbers are not.</p></div></div></section><section class="ms pay" data-n="11"><header class="mhead"><span class="mkick">Stop 5 of 6 · The payoff</span><h2 class="mtitle">Same team. A very different week.</h2></header><div class="mbody"><div class="mfit">
+  <div class="mseg two" id="mWeekSeg"><button type="button" data-w="before" class="on">Before</button><button type="button" data-w="after">After</button></div>
+  <div class="mweek" id="mWeek"></div><p class="mtot" id="mTot"></p></div></div></section><section class="ms pay" data-n="12"><header class="mhead"><span class="mkick">Stop 5 of 6 · The payoff</span><h2 class="mtitle">What PICs told me</h2></header><div class="mbody"><div class="mfit"><div class="mfb"><div><span class="mi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><p><b>Faster</b>Minutes, not a hunt through a shared sheet.</p></div><div><span class="mi"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span><p><b>Comes to them</b>Reminders find them. No more checking.</p></div><div><span class="mi"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><p><b>Easier to follow</b>Only their items, so it is clear what is left.</p></div></div><p class="mtech">Paraphrased in my words, from conversations with PICs.</p></div></div></section><section class="ms ink end" data-n="13">
+  <span class="mkick">Stop 6 of 6 · Say hi</span>
+  <h2 class="mend">The job is done.<span>The conversation isn't.</span></h2>
+  <p class="mlead">Working on messy processes in HR or operations? I'd like to hear it.</p>
+  <div class="mct"><a href="mailto:juanfrndo1@gmail.com"><small>Email</small>juanfrndo1@gmail.com</a><a href="https://www.linkedin.com/in/juanfernando10" target="_blank" rel="noopener"><small>LinkedIn</small>linkedin.com/in/juanfernando10</a></div>
+  <button type="button" class="mtop" id="mTop">Back to start ↑</button>
+  <p class="mfine">Personal portfolio. Names, data and screens are fictional or illustrative; figures are rounded.</p>
+</section></div><nav id="mdots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></nav><div id="mbar"><i></i></div>
 <footer class="wrap foot5"><span>Juan Fernando · HC People Data Operations</span><span>Personal portfolio. Names, data and screens in the demos are fictional or illustrative, and impact figures are rounded.</span></footer>
 
 <div class="ov" id="ov" hidden><div class="cv" role="dialog" aria-modal="true" aria-labelledby="cvTitle">
@@ -1185,6 +1358,102 @@ resetPills(); resetStuck(); resetPortal();
 showWeek('before'); addHand(document.querySelector('[data-w="after"]'));
 addHand(roleBtns.find(b=>b.dataset.r==='mgr'));
 }
+
+/* ================= PHONE VIEW ================= */
+(()=>{ if(!matchMedia('(max-width:760px)').matches) return;
+ const deck=document.getElementById('mdeck'); document.body.classList.add('md');
+ deck.querySelectorAll('[data-take]').forEach(ph=>{ const el=document.querySelector(ph.dataset.take); if(el) ph.replaceWith(el); else ph.remove(); });
+ const $=id=>document.getElementById(id), W=ms=>new Promise(r=>setTimeout(r,ms));
+ const slides=[...deck.querySelectorAll('.ms')], dots=[...document.querySelectorAll('#mdots i')], bar=document.querySelector('#mbar i');
+ // keep every slide inside one screen on very short phones
+ function fit(sl){ const box=sl.querySelector('.mbody'), f=sl.querySelector('.mfit'); if(!box||!f) return;
+   f.style.transform=''; f.style.width=''; f.style.marginLeft=''; 
+   const H=box.clientHeight-18, h=f.scrollHeight; if(h<=H) return;
+   const k=Math.max(.72,H/h); f.style.width=(100/k)+'%'; f.style.marginLeft=((1-1/k)*50)+'%'; f.style.transform='scale('+k+')'; }
+ const fitAll=()=>slides.forEach(fit); addEventListener('resize',fitAll);
+ const io=new IntersectionObserver(es=>es.forEach(e=>{ if(!e.isIntersecting) return; const i=slides.indexOf(e.target);
+   dots.forEach((d,k)=>d.classList.toggle('on',k===i)); bar.style.width=((i+1)/slides.length*100)+'%';
+   document.body.classList.toggle('dark',e.target.classList.contains('ink')); }),{root:deck,threshold:.6}); slides.forEach(s=>io.observe(s));
+ $('mTop').onclick=()=>deck.scrollTo({top:0,behavior:'smooth'});
+ matchMedia('(max-width:760px)').addEventListener('change',e=>{ if(!e.matches) location.reload(); });
+
+ // cover question
+ { const q=$('mAsk'), L=['Any update?','Checked it yet?','Where is it now?']; let i=0;
+   setInterval(()=>{ q.classList.add('out'); setTimeout(()=>{ i=(i+1)%L.length; q.textContent=L[i]; q.classList.remove('out'); },300); },2600); }
+
+ // risks + final-pay gate
+ { const rs=[...deck.querySelectorAll('.mr')], g=$('mGate'), t=$('mGateTxt'), b=g.querySelector('.mgbar i');
+   const upd=()=>{ const n=rs.filter(r=>r.classList.contains('ok')).length; b.style.width=(n/3*100)+'%';
+     g.classList.toggle('open',n===3); t.textContent = n===3 ? 'Released · 3 / 3' : 'On hold · '+n+' / 3'; };
+   rs.forEach(r=>r.onclick=()=>{ r.classList.toggle('ok'); r.querySelector('em').textContent=r.classList.contains('ok')?'Cleared':'To check'; upd(); }); }
+
+ // maze: a normal week
+ { const btn=$('mPlay'), cnt=$('mCnt'), note=$('mMazeNote'), td=k=>deck.querySelector('.msheet [data-k='+k+']');
+   const orig={id:'001045',na:'✓',date:'05-Jan',ow:'✓'}; let busy=false;
+   const tick=async to=>{ for(let n=+cnt.textContent+1;n<=to;n++){ cnt.textContent=n; await W(90);} };
+   btn.onclick=async()=>{ if(busy) return; busy=true; btn.disabled=true;
+     Object.keys(orig).forEach(k=>{ td(k).textContent=orig[k]; td(k).classList.remove('hit'); }); cnt.textContent='0';
+     const steps=[['id','1045','Mon · an ID lost its zeros.',3],['na','#N/A','Tue · a lookup broke after the HR pull.',6],['date','missed','Wed · a last day slipped by.',9],['ow','?','Thu · someone overwrote a sign-off.',12]];
+     for(const [k,v,msg,n] of steps){ await W(650); td(k).textContent=v; td(k).classList.add('hit'); note.textContent=msg; await tick(n); }
+     await W(700); note.innerHTML='A normal cycle: <b>10 to 15</b> follow-ups slipped.'; btn.textContent='↺ Replay'; btn.disabled=false; busy=false; }; }
+
+ // roles
+ { const card=$('mRoleCard'), seg=$('mRoles');
+   const V={
+    staff:`<h4>Unit B · my checkpoints</h4><p class="s">I only see the items my unit signs off.</p>
+      <div class="mxrow"><span>Laptop returned<small>Employee 001</small></span><span class="mtag y">Yes</span></div>
+      <div class="mxrow"><span>ID card returned<small>Employee 001</small></span><span class="mtag n">No</span></div>
+      <p class="mwarn">A "No" needs a reason before it saves: "Card lost, replacement in progress."</p>`,
+    mgr:`<h4>Unit B · to approve</h4><p class="s">Managers can fill in and check too, then approve.</p>
+      <div class="mxrow"><span>Employee 041<small>All items answered</small></span><button type="button">Approve</button></div>
+      <div class="mxrow"><span>Employee 042<small>1 note added</small></span><button type="button">Approve</button></div>
+      <div class="mxrow"><span>Employee 047<small>Waiting on staff</small></span><span class="mtag n">Open</span></div>`,
+    admin:`<h4>All units</h4><p class="s">The admin sees the whole picture and exports it.</p>`+
+      [['Unit A',100],['Unit B',80],['Unit C',60],['Unit D',90],['Unit E',40]].map(([u,p])=>`<div class="mbarrow"><span>${u}</span><i><b style="width:${p}%"></b></i><span>${p}%</span></div>`).join('')+
+      `<div class="mxrow"><span>Export to Sheets<small>One click, always current</small></span><span class="mtag y">Ready</span></div>`};
+   const show=r=>{ seg.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.r===r)); card.innerHTML=V[r]; card.style.animation='none'; void card.offsetWidth; card.style.animation='';
+     card.querySelectorAll('.mxrow button').forEach(b=>b.onclick=()=>{ b.classList.add('done'); b.textContent='Approved ✓'; }); };
+   seg.querySelector('[data-r=mgr]').classList.add('nudge');
+   seg.querySelectorAll('button').forEach(b=>b.onclick=()=>{ seg.querySelectorAll('.nudge').forEach(x=>x.classList.remove('nudge')); show(b.dataset.r); }); show('staff'); }
+
+ // four things
+ { const tabs=[...$('m4').children], st=$('m4s'), d=i=>`style="animation-delay:${i*0.25}s"`;
+   const V=[
+    `<div class="mfile"><i>XLSX</i>unit_B_template.xlsx</div><div class="prog"><i></i></div><p class="big">148 rows · about 3 min</p><p class="mxcap">Checked and saved in one upload, instead of hours of typing.</p>`,
+    `<div class="ln" ${d(0)}><s>1045</s><b>001045 · zeros kept</b></div><div class="ln" ${d(1)}><s>#N/A</s><b>Employee 002 · healed</b></div><div class="ln" ${d(2)}><s>3/1/99</s><b>03-Jan-2099</b></div><p class="mxcap">Syncs with the HR list. Nobody's progress is touched.</p>`,
+    `<div class="ln" ${d(0)}><span>Unit C sign-off</span><b style="color:#b26b00">Due in 3 days</b></div><div class="ln" ${d(1)}><span>Email reminder</span><b style="color:#b26b00">Due today</b></div><div class="ln" ${d(2)}><span>Unit C sign-off</span><b>Cleared</b></div><p class="mxcap">Every Tuesday and Friday, automatically.</p>`,
+    `<p class="pf" ${d(0)}>Cases froze before staff could add notes → <b>each unit locks only after its own manager approves.</b></p><p class="pf" ${d(1)}>A 150-row upload hid the confirm button → <b>the button now stays pinned.</b></p><p class="pf" ${d(2)}>Saving on every keystroke → <b>it waits for a pause, then saves once.</b></p>`];
+   const show=i=>{ tabs.forEach((b,k)=>b.classList.toggle('on',k===i)); st.innerHTML=V[i]; };
+   tabs.forEach((b,k)=>b.onclick=()=>show(k)); show(0); }
+
+ // portal
+ { const app=$('mApp'), seg=$('mTabs'); let left=8;
+   const dash=()=>`<div class="mstats"><div class="mxhl"><b id="mLeft">${left}</b><span>Manager validation</span></div><div><b>2</b><span>Not started</span></div><div><b>5</b><span>Needs action</span></div><div><b>3</b><span>Waiting to finish</span></div><div><b>128</b><span>Completed</span></div></div>
+      <div class="mxrow"><span>Employee 041<small>Bonus return: none</small></span><button type="button">Approve</button></div>
+      <div class="mxrow"><span>Employee 042<small>Bonus return: none</small></span><button type="button">Approve</button></div>`;
+   const V={dash,
+    inbox:()=>`<div class="mmsg"><small>Today · to all teams</small>Dear all teams, Employee 052 (ID 000552) has <b>cancelled their resignation</b>. Please restore their access and benefits. Thank you.</div>
+      <div class="mmsg"><small>Yesterday · to all teams</small>Dear all teams, Employee 038 (ID 000538) has <b>cancelled their resignation</b>. Please adjust their access and rights. Thank you.</div>`,
+    load:()=>`<div class="mfile"><i>XLSX</i>unit_B_template.xlsx</div><div class="mdrop">Drop the filled template here</div>
+      <div class="mxrow"><span>000123 · Employee 001</span><span class="mtag y">ready</span></div><div class="mxrow"><span>000124 · Employee 002</span><span class="mtag y">ready</span></div>
+      <p class="mtech">You only see the questions your role may answer.</p>`};
+   const show=v=>{ seg.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===v)); app.innerHTML=V[v](); app.style.animation='none'; void app.offsetWidth; app.style.animation='';
+     app.querySelectorAll('.mxrow button').forEach(b=>b.onclick=()=>{ if(b.classList.contains('done')) return; b.classList.add('done'); b.textContent='Approved ✓'; left--; const l=$('mLeft'); if(l) l.textContent=left; }); };
+   seg.querySelector('[data-v=inbox]').classList.add('nudge');
+   seg.querySelectorAll('button').forEach(b=>b.onclick=()=>{ seg.querySelectorAll('.nudge').forEach(x=>x.classList.remove('nudge')); show(b.dataset.v); }); show('dash'); }
+
+ // week
+ { const wk=$('mWeek'), tot=$('mTot'), seg=$('mWeekSeg');
+   const D={before:[['Mon',['Pull HR list','Fix #N/A']],['Tue',['Chase PICs','Reconcile']],['Wed',['Check last days','Chase again']],['Thu',['Fix overwrites','Reconcile']],['Fri',['Who missed what?','Chase again']]],
+            after:[['Mon',['Bulk upload · 3 min']],['Tue',['Reminders go out']],['Wed',[]],['Thu',[]],['Fri',['Reminders go out']]]};
+   const show=w=>{ seg.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.w===w));
+     wk.innerHTML=D[w].map(([d,ts])=>`<div class="mday"><b>${d}</b>${ts.map((t,i)=>`<span class="${w==='after'?'g':''}" style="animation-delay:${i*80}ms">${t}</span>`).join('')}</div>`).join('');
+     tot.innerHTML = w==='before' ? '<b>≈ 6 hours</b> of manual work, every week' : '<b>≈ 3 minutes</b> of hands-on work. The portal does the rest.'; };
+   seg.querySelector('[data-w=after]').classList.add('nudge');
+   seg.querySelectorAll('button').forEach(b=>b.onclick=()=>{ seg.querySelectorAll('.nudge').forEach(x=>x.classList.remove('nudge')); show(b.dataset.w); }); show('before'); }
+
+ fitAll(); setTimeout(fitAll,300);
+})();
 </script>
 </body>
 </html>
