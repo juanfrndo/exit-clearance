@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=1440">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light">
+<meta name="theme-color" content="#faf9f5">
 <title>Exit Clearance · Juan Fernando</title>
 <meta property="og:type" content="website">
 <meta property="og:title" content="From “Any update?” to “It's done.” · Juan Fernando">
@@ -542,7 +543,7 @@ html{scroll-behavior:smooth;scroll-padding-top:120px}
 [data-s="3"] .doc{transform:translate(270px,0)}[data-s="3"] .q,[data-s="3"] .merr{opacity:1}
 [data-s="4"] .route,[data-s="5"] .route,[data-s="6"] .route{stroke-dashoffset:0}
 [data-s="4"] .doc,[data-s="5"] .doc{animation:travel 4s ease-in-out infinite}
-[data-s="5"] .mbell{opacity:1}[data-s="5"] .mbell g{animation:ring5 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:top center}
+[data-s="5"] .mbell{opacity:1}[data-s="5"] .mbell .bi{animation:ring5 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:top center}
 [data-s="5"] .chk,[data-s="6"] .chk{opacity:1}
 .chk:nth-child(2){transition-delay:.3s}.chk:nth-child(3){transition-delay:.6s}.chk:nth-child(4){transition-delay:.9s}.chk:nth-child(5){transition-delay:1.2s}
 [data-s="6"] .doc{transform:translate(500px,-60px) rotate(-8deg)}
@@ -594,6 +595,64 @@ html{scroll-behavior:smooth;scroll-padding-top:120px}
   .chhead{grid-template-columns:1fr}.chno{width:52px;height:52px}
 }
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+
+
+/* ===== phone: slide-by-slide layout ===== */
+@media(max-width:760px){
+  html{scroll-snap-type:y proximity;scroll-padding-top:58px}
+  body{font-size:17px}
+  .hero6,.story5,.chhead,.end7,.snap{scroll-snap-align:start}
+  .hero6{min-height:calc(100svh - 58px);justify-content:center;padding-block:28px 32px}
+  .who6{font-size:13.5px;padding:7px 14px}
+  .talk6{gap:6px;margin:22px 0 20px}
+  .bq6{font-size:clamp(34px,10vw,44px);padding:14px 20px}.bq6.bad{min-width:0}
+  .path6{width:26px;height:34px;transform:none}.path6 i{left:50%;right:auto;top:0;bottom:0;border-top:0;border-left:3px dashed var(--line)}.path6 svg{display:none}
+  .path6::after{content:"↓";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:800 18px var(--display);color:var(--muted);background:var(--bg);padding:2px 0}
+  .lead6{font-size:17.5px;line-height:1.55}
+  .rib6 b{font-size:22px}.rib6 span{font-size:14px}
+  .story5 .sstage{min-height:calc(100svh - 58px);align-content:center;padding-block:14px;gap:10px}
+  .mapcard{min-height:0;padding:34px 6px 64px}
+  .mapcard svg.vmap{display:block;height:min(50svh,440px);width:100%;max-height:none}
+  .vmap .mlbl{font-size:19px}
+  .scap h2{font-size:23px}
+  .ch{padding-block:44px 56px;gap:22px}
+  .chno{display:none}
+  .chhead h2{font-size:clamp(30px,8.6vw,38px);line-height:1.08}
+  .chhead p{font-size:17px}
+  .chhead{min-height:0}
+  .hand{display:none}
+  .pill:not(.cleared) .st{animation:stpulse 1.6s ease-in-out infinite}
+  @keyframes stpulse{50%{box-shadow:0 0 0 5px rgba(200,50,47,.18)}}
+  .pill b{font-size:18px}.pill span{font-size:15.5px}
+  table{font-size:12.5px;min-width:0}th{font-size:11.5px}th,td{padding:7px 6px}
+  th:nth-child(2),td:nth-child(2){display:none}
+  .sheetbar{font-size:12px}
+  .results .res:last-child{grid-column:1/-1}
+  .res b{font-size:22px!important;white-space:normal!important}
+  .fbc p{font-size:16px}
+  .browser .dummy,.app>.dummy{top:auto!important;bottom:8px;right:8px!important}
+  .endin h2{font-size:clamp(38px,11vw,48px)}
+  .end7{min-height:calc(100svh - 58px)}
+
+  .ptabs{grid-template-columns:1fr 1fr!important;gap:8px}.ptab{padding:12px!important}.ptab b{font-size:15px}
+  .pstage{min-height:300px!important}
+  .day{display:flex!important;flex-wrap:wrap;align-items:center;gap:6px;min-height:0!important;padding:8px 0 0}
+  .day>b{width:40px;flex:none}.task{padding:6px 9px;font-size:13.5px}
+  .res b{font-size:20px!important;white-space:nowrap!important}
+  .endin h2{font-size:8.6vw!important}.endin h2 span{white-space:nowrap}
+  #mock{padding-top:40px!important}.pscene{padding-top:56px!important;justify-content:flex-start!important}
+  .role{font-size:15px;padding:0 14px;min-height:40px}
+  .foot5{font-size:13.5px}
+}
+/* ===== phone: vertical map ===== */
+.vmap{display:none}
+@keyframes chaosv{0%,100%{transform:translate(0,0)}15%{transform:translate(-90px,300px)}30%{transform:translate(80px,90px)}45%{transform:translate(-70px,260px)}60%{transform:translate(90px,180px)}75%{transform:translate(-40px,420px)}90%{transform:translate(-80px,90px)}}
+@keyframes travelv{0%{transform:translate(0,0)}85%,100%{transform:translate(0,480px)}}
+[data-s="2"] .vmap .doc{animation:chaosv 4.8s ease-in-out infinite}
+[data-s="3"] .vmap .doc{transform:translate(0,240px)}
+[data-s="4"] .vmap .doc,[data-s="5"] .vmap .doc{animation:travelv 4s ease-in-out infinite}
+[data-s="6"] .vmap .doc{transform:translate(96px,470px) rotate(-8deg)}
+@media(max-width:760px){.mapcard svg.hmap{display:none}}
 #ch-res .res b{font-size:clamp(20px,1.7vw,26px);white-space:nowrap}
 .day{min-height:110px}
 .ct7 div{width:min(420px,100%)}.ct7 a{white-space:nowrap}@media(max-width:480px){.ct7 a{white-space:normal}}
@@ -632,15 +691,16 @@ html{scroll-behavior:smooth;scroll-padding-top:120px}
     <div class="mapcard" id="map" data-s="1">
       <span class="dummy">ILLUSTRATIVE</span>
       <div class="dotsnav" id="dots"><button type="button" aria-label="Step 1"></button><button type="button" aria-label="Step 2"></button><button type="button" aria-label="Step 3"></button><button type="button" aria-label="Step 4"></button><button type="button" aria-label="Step 5"></button><button type="button" aria-label="Step 6"></button></div>
-      <svg viewBox="0 40 620 262" role="img" aria-label="A file travelling past five desks to the final salary">
+      <svg class="hmap" viewBox="0 40 620 262" role="img" aria-label="A file travelling past five desks to the final salary">
         <g class="tangle"><path d="M70 175 C 120 60, 260 60, 330 150"/><path d="M150 190 C 210 300, 380 300, 420 190"/><path d="M240 160 C 300 40, 480 60, 510 160"/><path d="M330 195 C 260 290, 140 280, 150 200"/><path d="M420 160 C 380 70, 220 80, 240 150"/><path d="M510 190 C 470 290, 300 300, 330 200"/></g>
-        <path class="route" d="M70 175 H 590"/><g><g transform="translate(118 150)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v24M56 20v24"/><text class="mlbl" x="32" y="66" text-anchor="middle">Team A</text></g><g transform="translate(208 150)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v24M56 20v24"/><text class="mlbl" x="32" y="66" text-anchor="middle">Team B</text></g><g transform="translate(298 150)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v24M56 20v24"/><text class="mlbl" x="32" y="66" text-anchor="middle">Team C</text></g><g transform="translate(388 150)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v24M56 20v24"/><text class="mlbl" x="32" y="66" text-anchor="middle">Team D</text></g><g transform="translate(478 150)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v24M56 20v24"/><text class="mlbl" x="32" y="66" text-anchor="middle">Approver</text></g></g><g><g class="chk"><circle cx="150" cy="128" r="13" fill="#1d7f55"/><path d="M144 128l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g class="chk"><circle cx="240" cy="128" r="13" fill="#1d7f55"/><path d="M234 128l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g class="chk"><circle cx="330" cy="128" r="13" fill="#1d7f55"/><path d="M324 128l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g class="chk"><circle cx="420" cy="128" r="13" fill="#1d7f55"/><path d="M414 128l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g class="chk"><circle cx="510" cy="128" r="13" fill="#1d7f55"/><path d="M504 128l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g></g><g class="mbell"><g transform="translate(176 92)"><path d="M10 2a2 2 0 0 1 2 2v1a6 6 0 0 1 4 5.6V15l2 3H2l2-3v-4.4A6 6 0 0 1 8 5V4a2 2 0 0 1 2-2z" fill="#f2dca9" stroke="#1b1c1f" stroke-width="1.8"/></g><g transform="translate(356 92)"><path d="M10 2a2 2 0 0 1 2 2v1a6 6 0 0 1 4 5.6V15l2 3H2l2-3v-4.4A6 6 0 0 1 8 5V4a2 2 0 0 1 2-2z" fill="#f2dca9" stroke="#1b1c1f" stroke-width="1.8"/></g><g transform="translate(446 92)"><path d="M10 2a2 2 0 0 1 2 2v1a6 6 0 0 1 4 5.6V15l2 3H2l2-3v-4.4A6 6 0 0 1 8 5V4a2 2 0 0 1 2-2z" fill="#f2dca9" stroke="#1b1c1f" stroke-width="1.8"/></g></g>
+        <path class="route" d="M70 175 H 590"/><g><g transform="translate(118 150)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v24M56 20v24"/><text class="mlbl" x="32" y="66" text-anchor="middle">Team A</text></g><g transform="translate(208 150)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v24M56 20v24"/><text class="mlbl" x="32" y="66" text-anchor="middle">Team B</text></g><g transform="translate(298 150)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v24M56 20v24"/><text class="mlbl" x="32" y="66" text-anchor="middle">Team C</text></g><g transform="translate(388 150)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v24M56 20v24"/><text class="mlbl" x="32" y="66" text-anchor="middle">Team D</text></g><g transform="translate(478 150)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v24M56 20v24"/><text class="mlbl" x="32" y="66" text-anchor="middle">Approver</text></g></g><g><g class="chk"><circle cx="150" cy="128" r="13" fill="#1d7f55"/><path d="M144 128l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g class="chk"><circle cx="240" cy="128" r="13" fill="#1d7f55"/><path d="M234 128l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g class="chk"><circle cx="330" cy="128" r="13" fill="#1d7f55"/><path d="M324 128l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g class="chk"><circle cx="420" cy="128" r="13" fill="#1d7f55"/><path d="M414 128l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g class="chk"><circle cx="510" cy="128" r="13" fill="#1d7f55"/><path d="M504 128l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g></g><g class="mbell"><g transform="translate(176 92)"><g class="bi"><path d="M10 2a2 2 0 0 1 2 2v1a6 6 0 0 1 4 5.6V15l2 3H2l2-3v-4.4A6 6 0 0 1 8 5V4a2 2 0 0 1 2-2z" fill="#f2dca9" stroke="#1b1c1f" stroke-width="1.8"/></g></g><g transform="translate(356 92)"><g class="bi"><path d="M10 2a2 2 0 0 1 2 2v1a6 6 0 0 1 4 5.6V15l2 3H2l2-3v-4.4A6 6 0 0 1 8 5V4a2 2 0 0 1 2-2z" fill="#f2dca9" stroke="#1b1c1f" stroke-width="1.8"/></g></g><g transform="translate(446 92)"><g class="bi"><path d="M10 2a2 2 0 0 1 2 2v1a6 6 0 0 1 4 5.6V15l2 3H2l2-3v-4.4A6 6 0 0 1 8 5V4a2 2 0 0 1 2-2z" fill="#f2dca9" stroke="#1b1c1f" stroke-width="1.8"/></g></g></g>
         <g><g class="merr"><rect x="196" y="96" width="88" height="26" rx="13" fill="#fbe3e1" stroke="#c8322f"/><text x="240" y="114" text-anchor="middle" style="font:600 12px 'IBM Plex Mono',monospace;fill:#c8322f">#N/A</text></g><g class="merr"><rect x="282" y="56" width="96" height="26" rx="13" fill="#fbe3e1" stroke="#c8322f"/><text x="330" y="74" text-anchor="middle" style="font:600 12px 'IBM Plex Mono',monospace;fill:#c8322f">ID 1045?</text></g><g class="merr"><rect x="452" y="96" width="116" height="26" rx="13" fill="#fbe3e1" stroke="#c8322f"/><text x="510" y="114" text-anchor="middle" style="font:600 12px 'IBM Plex Mono',monospace;fill:#c8322f">date missed</text></g></g>
         <text class="mlbl" x="44" y="232" text-anchor="middle">Resigns</text>
         <circle class="coin" cx="590" cy="175" r="22" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><text x="590" y="181" text-anchor="middle" style="font:800 15px 'Archivo',sans-serif;fill:#1b1c1f">Rp</text><text class="mlbl" x="590" y="226" text-anchor="middle">Salary</text>
         <g class="doc"><g transform="translate(28 150)"><rect x="0" y="0" width="34" height="44" rx="4" fill="#fff" stroke="#1b1c1f" stroke-width="2.4"/><path d="M7 12h20M7 20h20M7 28h13" stroke="#1b1c1f" stroke-width="2" stroke-linecap="round"/><g class="q"><circle cx="34" cy="0" r="11" fill="#c8322f"/><text x="34" y="5" text-anchor="middle" style="font:800 14px 'Archivo',sans-serif;fill:#fff">?</text></g></g></g>
         <g class="stampg"><rect x="420" y="246" width="170" height="44" rx="6" fill="#fff" stroke="#1d7f55" stroke-width="3.5"/><text x="505" y="276" text-anchor="middle" style="font:900 22px 'Archivo',sans-serif;fill:#1d7f55;letter-spacing:.06em">CLEARED</text></g>
       </svg>
+      <svg class="vmap" viewBox="0 0 320 660" role="img" aria-label="A file travelling past five desks to the final salary"><g class="tangle"><path d="M160 90 C 310 120, 20 200, 160 245"/><path d="M160 245 C 10 290, 310 330, 160 385"/><path d="M160 385 C 310 430, 20 480, 160 530"/><path d="M60 150 C 300 230, 30 330, 280 430"/><path d="M270 160 C 20 260, 300 360, 50 470"/></g><path class="route" d="M160 90 V 560"/><g><g transform="translate(128 120)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v22M56 20v22"/><text class="mlbl" x="80" y="18" text-anchor="start">Team A</text></g><g transform="translate(128 200)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v22M56 20v22"/><text class="mlbl" x="80" y="18" text-anchor="start">Team B</text></g><g transform="translate(128 280)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v22M56 20v22"/><text class="mlbl" x="80" y="18" text-anchor="start">Team C</text></g><g transform="translate(128 360)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v22M56 20v22"/><text class="mlbl" x="80" y="18" text-anchor="start">Team D</text></g><g transform="translate(128 440)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v22M56 20v22"/><text class="mlbl" x="80" y="18" text-anchor="start">Approver</text></g></g><g><g class="chk"><circle cx="100" cy="132" r="13" fill="#1d7f55"/><path d="M94 132l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g class="chk"><circle cx="100" cy="212" r="13" fill="#1d7f55"/><path d="M94 212l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g class="chk"><circle cx="100" cy="292" r="13" fill="#1d7f55"/><path d="M94 292l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g class="chk"><circle cx="100" cy="372" r="13" fill="#1d7f55"/><path d="M94 372l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g class="chk"><circle cx="100" cy="452" r="13" fill="#1d7f55"/><path d="M94 452l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g></g><g class="mbell"><g transform="translate(62 122)"><g class="bi"><path d="M10 2a2 2 0 0 1 2 2v1a6 6 0 0 1 4 5.6V15l2 3H2l2-3v-4.4A6 6 0 0 1 8 5V4a2 2 0 0 1 2-2z" fill="#f2dca9" stroke="#1b1c1f" stroke-width="1.8"/></g></g><g transform="translate(62 282)"><g class="bi"><path d="M10 2a2 2 0 0 1 2 2v1a6 6 0 0 1 4 5.6V15l2 3H2l2-3v-4.4A6 6 0 0 1 8 5V4a2 2 0 0 1 2-2z" fill="#f2dca9" stroke="#1b1c1f" stroke-width="1.8"/></g></g><g transform="translate(62 362)"><g class="bi"><path d="M10 2a2 2 0 0 1 2 2v1a6 6 0 0 1 4 5.6V15l2 3H2l2-3v-4.4A6 6 0 0 1 8 5V4a2 2 0 0 1 2-2z" fill="#f2dca9" stroke="#1b1c1f" stroke-width="1.8"/></g></g></g><g><g class="merr"><rect x="4" y="164" width="92" height="26" rx="13" fill="#fbe3e1" stroke="#c8322f"/><text x="50.0" y="182" text-anchor="middle" style="font:600 12px 'IBM Plex Mono',monospace;fill:#c8322f">#N/A</text></g><g class="merr"><rect x="4" y="300" width="92" height="26" rx="13" fill="#fbe3e1" stroke="#c8322f"/><text x="50.0" y="318" text-anchor="middle" style="font:600 12px 'IBM Plex Mono',monospace;fill:#c8322f">ID 1045?</text></g><g class="merr"><rect x="200" y="402" width="116" height="26" rx="13" fill="#fbe3e1" stroke="#c8322f"/><text x="258.0" y="420" text-anchor="middle" style="font:600 12px 'IBM Plex Mono',monospace;fill:#c8322f">date missed</text></g></g><text class="mlbl" x="160" y="24" text-anchor="middle">Resigns</text><circle class="coin" cx="160" cy="578" r="22" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><text x="160" y="584" text-anchor="middle" style="font:800 15px 'Archivo',sans-serif;fill:#1b1c1f">Rp</text><text class="mlbl" x="196" y="584" text-anchor="start">Salary</text><g class="doc"><g transform="translate(143 36)"><rect x="0" y="0" width="34" height="44" rx="4" fill="#fff" stroke="#1b1c1f" stroke-width="2.4"/><path d="M7 12h20M7 20h20M7 28h13" stroke="#1b1c1f" stroke-width="2" stroke-linecap="round"/><g class="q"><circle cx="34" cy="0" r="11" fill="#c8322f"/><text x="34" y="5" text-anchor="middle" style="font:800 14px 'Archivo',sans-serif;fill:#fff">?</text></g></g></g><g class="stampg"><rect x="40" y="610" width="170" height="42" rx="6" fill="#fff" stroke="#1d7f55" stroke-width="3.5"/><text x="125" y="639" text-anchor="middle" style="font:900 22px 'Archivo',sans-serif;fill:#1d7f55;letter-spacing:.06em">CLEARED</text></g></svg>
       <div class="ctl5"><button type="button" id="storyBtn" aria-label="Pause">❚❚</button><div class="prog5" id="prog5"></div></div>
     </div>
     <div class="scap" id="scap"><div id="scapText"></div><div class="side"><span class="pay5" id="pay5">Salary on hold</span><button class="codebtn" type="button" id="stageCode" hidden>&lt;/&gt; View code</button></div></div>
