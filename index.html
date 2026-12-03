@@ -6,9 +6,9 @@
 <title>Exit Clearance Case File</title>
 <meta property="og:type" content="website">
 <meta property="og:title" content="Exit Clearance Case File · Juan Fernando">
-<meta property="og:description" content="How I turned employee offboarding from a spreadsheet hunt into a tracked, approved, audit-ready workflow. Interactive case study, dummy data only.">
+<meta property="og:description" content="How I turned employee offboarding from a spreadsheet hunt into a tracked, approved workflow. Interactive case study, dummy data only.">
 <meta name="author" content="Juan Fernando">
-<meta name="description" content="Case study by Juan Fernando: an internal portal that turns employee offboarding into a tracked, approved, audit-ready workflow.">
+<meta name="description" content="Case study by Juan Fernando: an internal portal that turns employee offboarding into a tracked, approved and fully documented workflow.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -300,7 +300,7 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
 .bbar{display:flex;align-items:center;gap:14px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--bg)}
 .bbar .dots{display:flex;gap:6px}.bbar .dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}
 .url{font:500 12.5px var(--mono);color:var(--muted);background:var(--paper);padding:4px 12px;border-radius:999px;border:1px solid var(--line)}
-.app{position:relative;background:light-dark(#f6f7f9,#17181b);font-size:13px;--rd:#9e1426;--rd2:#7a0e1d}
+.app{position:relative;background:light-dark(#f6f7f9,#17181b);font-size:13px;--rd:#3d4a5c;--rd2:#2b3441}
 .ahead{background:linear-gradient(90deg,var(--rd2),var(--rd));color:#fff;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 16px}
 .brand{display:flex;gap:10px;align-items:center}.logo{width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.15);display:grid;place-items:center}
 .brand b{font:800 15px var(--display);display:block}.brand small{font-size:11px;opacity:.9;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
@@ -477,10 +477,10 @@ html.staged.portrait body{background:var(--bg)}
       <span class="status">Case study · Exit Clearance Portal</span>
       <h1 id="h-sub">One resignation. 11 sign-offs. 5 units. <span class="hl">Who's chasing?</span></h1>
       <p class="tagline">Every exit, cleared on time. Nothing slips through.</p>
-      <p class="lead">I built the answer: an internal portal that turns offboarding from a spreadsheet hunt into a <strong>tracked, approved, audit-ready workflow</strong>. Built solo, end to end, with <strong>300+ exits</strong> cleared through it so far.</p>
+      <p class="lead">I built the answer: an internal portal that turns offboarding from a spreadsheet hunt into a <strong>tracked, approved and fully documented workflow</strong>. Built solo, end to end, and it has handled <strong>hundreds of exits</strong> so far.</p>
       <div class="stats">
         <div><b>6 h → 3 min</b><span>weekly update work, now one bulk upload</span></div>
-        <div><b class="ok">10–15 → rare</b><span>sign-offs missed per cycle, before vs after</span></div>
+        <div><b class="ok">10–15 → rare</b><span>follow-ups that slipped per cycle, before vs after</span></div>
         <div><b>2 wks · $0</b><span>from idea to live, no new licences</span></div>
       </div>
       <div class="who"><div class="av">JF</div><div><b>Juan Fernando</b><span>HC People Data Operations · Bank Sinarmas</span></div></div>
@@ -534,7 +534,7 @@ html.staged.portrait body{background:var(--bg)}
     <div>
       <span class="status">Status: pending · 11 sign-offs</span>
       <h2 id="h-pen">Leaving a company takes more paperwork than joining it.</h2>
-      <p class="lead">Before an employee's final pay can go out, eleven checkpoints across five units have to sign off. They fall into <strong>three kinds of risk</strong>. Miss one, and it turns into an audit question or a payment held up.</p>
+      <p class="lead">Before an employee's final pay can go out, eleven checkpoints across five units have to sign off. They fall into <strong>three kinds of risk</strong>. Miss one, and the final payment has to wait.</p>
     </div>
     <div>
       <div class="pillars" id="pillars">
@@ -573,15 +573,15 @@ html.staged.portrait body{background:var(--bg)}
   <div class="stuck-top">
     <div>
       <span class="status red">Status: stuck · the old way</span>
-      <h2 id="h-stk">One shared sheet. Thirty people. Zero guardrails.</h2>
+      <h2 id="h-stk">One shared sheet. Dozens of people. A lot of chasing.</h2>
       <p class="lead">Every unit worked in the same spreadsheet. PICs had to keep checking it by hand, and the admin spent about <strong>6 hours a week</strong> reconciling it row by row.</p>
     </div>
-    <div class="counter" id="counterBox"><b id="missed">0</b><span id="missedTxt">sign-offs missed this cycle. A normal cycle ended at 10 to 15.</span></div>
+    <div class="counter" id="counterBox"><b id="missed">0</b><span id="missedTxt">follow-ups slipped this cycle. A normal cycle had 10 to 15.</span></div>
   </div>
 
   <div class="sheetwrap" id="sheet">
     <span class="dummy" style="bottom:10px;right:12px">DUMMY DATA</span>
-    <div class="sheetbar"><span class="dots"><i></i><i></i><i></i></span><span>clearance_tracker_FINAL_v7 (2).xlsx · shared with 30 people</span><button class="btn" id="play" type="button" style="min-height:36px;font-size:13px">▶ Watch a normal week</button></div>
+    <div class="sheetbar"><span class="dots"><i></i><i></i><i></i></span><span>clearance_tracker_FINAL_v7 (2).xlsx · shared with everyone</span><button class="btn" id="play" type="button" style="min-height:36px;font-size:13px">▶ Watch a normal week</button></div>
     <div class="grid"><table><thead><tr><th>Employee ID</th><th>Name</th><th>Last day</th><th>Unit A</th><th>Unit B</th><th>Unit C</th><th>Unit D</th><th>Unit E</th></tr></thead><tbody id="tb"></tbody></table></div>
     <span class="cur-tag" id="tag">PIC 07 is editing</span>
     <div class="healbar"><button type="button" class="healbtn" id="healBtn" hidden>Now run the same week through the portal</button><a href="#progress" class="cta" id="cta" hidden>How? Keep scrolling ↓</a></div>
@@ -590,8 +590,8 @@ html.staged.portrait body{background:var(--bg)}
   <div class="pains" id="pains">
     <div class="pain"><b>IDs that lose their zeros</b><span>Employee 001045 quietly becomes 1045, and every lookup on it breaks.</span></div>
     <div class="pain"><b>Lookups that turn into #N/A</b><span>A fresh pull from the HR master and half a column stops matching.</span></div>
-    <div class="pain"><b>Anyone can overwrite anyone</b><span>No unit owns its own columns, and nothing locks after approval.</span></div>
-    <div class="pain"><b>Deadlines nobody sees</b><span>Last days pass without a flag, so sign-offs slip until payroll asks.</span></div>
+    <div class="pain"><b>Everyone in one file</b><span>Many people editing the same sheet meant entries could clash.</span></div>
+    <div class="pain"><b>Dates that are easy to miss</b><span>Without a flag, follow-ups slipped until someone noticed.</span></div>
   </div>
 </section>
 
@@ -672,7 +672,7 @@ html.staged.portrait body{background:var(--bg)}
       <div class="pscene sc-fix" role="tabpanel">
         <div class="fx" style="--d:0s"><div class="fin"><b class="pr">Problem</b><p>Cases froze before staff could add notes.</p></div><div class="fout"><b class="fi">Fix</b><p>Each unit locks only after its own manager approves.</p></div></div>
         <div class="fx" style="--d:1.3s"><div class="fin"><b class="pr">Problem</b><p>A 150-row upload hid the confirm button.</p></div><div class="fout"><b class="fi">Fix</b><p>The preview scrolls; the button stays pinned.</p></div></div>
-        <div class="fx" style="--d:2.6s"><div class="fin"><b class="pr">Problem</b><p>30 people typing meant saving on every keystroke.</p></div><div class="fout"><b class="fi">Fix</b><p>It waits for a short pause, then saves once.</p></div></div>
+        <div class="fx" style="--d:2.6s"><div class="fin"><b class="pr">Problem</b><p>Many people typing meant saving on every keystroke.</p></div><div class="fout"><b class="fi">Fix</b><p>It waits for a short pause, then saves once.</p></div></div>
       </div>
     </div>
   </div>
@@ -690,7 +690,7 @@ html.staged.portrait body{background:var(--bg)}
       <div class="ccard"><svg viewBox="0 0 120 80" aria-hidden="true" class="ill"><rect x="38" y="34" width="44" height="34" rx="5" class="manila2"/><path d="M48 34v-8a12 12 0 0 1 24 0v8"/><circle cx="60" cy="50" r="4" fill="var(--ink)"/><g class="cstamp"><rect x="70" y="6" width="44" height="18" rx="3" fill="var(--paper)" stroke="var(--ok)"/><text x="92" y="19" text-anchor="middle" style="font:900 9px var(--display);fill:var(--ok);stroke:none">APPROVED</text></g></svg>
         <b>Locks only after the manager signs</b><span class="pro">✓ Staff can still add notes until then</span></div>
       <div class="ccard"><svg viewBox="0 0 120 80" aria-hidden="true" class="ill"><rect x="14" y="20" width="40" height="22" rx="11" fill="var(--bad-soft)" stroke="var(--bad)"/><text x="34" y="35" text-anchor="middle" style="font:800 11px var(--display);fill:var(--bad);stroke:none">No</text><path d="M58 31h10"/><path d="M64 26l5 5-5 5"/><rect x="72" y="14" width="40" height="52" rx="4" class="paper"/><path d="M79 26h26M79 34h22M79 42h24M79 50h14"/><path class="pen" d="M96 70l14-22 5 3-14 22-6 2z" fill="var(--manila-2)"/></svg>
-        <b>A "No" always needs a reason</b><span class="pro">✓ Every open item is explained for audit</span></div>
+        <b>A "No" always needs a reason</b><span class="pro">✓ Every open item comes with a reason</span></div>
     </div>
   </div>
 </section>
@@ -699,7 +699,7 @@ html.staged.portrait body{background:var(--bg)}
 <section class="band slide" id="approved" data-tab="approved" aria-labelledby="h-app">
   <div class="apptop"><div>
     <span class="status" style="color:var(--ok)">Status: approved · the results</span>
-    <h2 id="h-app" class="h2s">Same team. Same 30 people. A very different week.</h2>
+    <h2 id="h-app" class="h2s">Same team. Same people. A very different week.</h2>
   </div><div class="seg" role="group" aria-label="Portal view"><button type="button" aria-pressed="true" data-v="dash">Dashboard</button><button type="button" aria-pressed="false" data-v="inbox">Inbox</button><button type="button" aria-pressed="false" data-v="loader">Excel loader</button></div></div>
   <div class="real">
     <div class="browser">
@@ -715,7 +715,7 @@ html.staged.portrait body{background:var(--bg)}
           <div class="kpi"><b>2</b><span>Not started</span></div>
           <div class="kpi"><b>5</b><span>Needs action</span></div>
           <div class="kpi"><b>3</b><span>Waiting to finish</span></div>
-          <div class="kpi"><b>310</b><span>Completed</span></div>
+          <div class="kpi"><b>128</b><span>Completed</span></div>
         </div>
         <div class="abody">
           <div class="alist">
@@ -741,7 +741,7 @@ html.staged.portrait body{background:var(--bg)}
           <div class="dz"><span class="xl">X</span><b>2. Drag & drop the Excel file here</b><small>or click to browse (.xlsx)</small></div></div></div>
       </div>
     </div>
-    <p class="hint">Recreated from the live portal: the layout and features are real; names, IDs, dates and counts are dummy. Labels translated from Bahasa Indonesia.</p>
+    <p class="hint">A simplified recreation for illustration: the features are real; the look, names, IDs, dates and counts are not. Labels translated from Bahasa Indonesia.</p>
   </div>
 </section>
 
@@ -763,10 +763,10 @@ html.staged.portrait body{background:var(--bg)}
   <h2 id="h-res" class="h2s">What changed, in numbers.</h2></div>
   <div class="results">
     <div class="res"><b>6 h → 3 min</b><span>weekly update work for the admin</span></div>
-    <div class="res"><b style="color:var(--ok)">10–15 → rare</b><span>missed sign-offs per cycle; the odd one now is a PIC who skipped a reminder</span></div>
-    <div class="res"><b>30 PICs · 5 units</b><span>working in one place, each seeing only their part</span></div>
+    <div class="res"><b style="color:var(--ok)">10–15 → rare</b><span>follow-ups that slipped per cycle; the odd one now is a skipped reminder</span></div>
+    <div class="res"><b>Every PIC, one place</b><span>each unit seeing only its own part</span></div>
     <div class="res"><b>2 weeks · $0</b><span>from first sketch to live, built solo</span></div>
-    <div class="res"><b>300+</b><span>exits cleared through the portal so far</span></div>
+    <div class="res"><b>Hundreds</b><span>of exits handled through the portal so far</span></div>
   </div>
   <div class="fb">
     <div class="fbhead"><b>What PICs told me after go-live</b><span>Paraphrased in my words, from conversations with PICs</span></div>
@@ -791,9 +791,9 @@ html.staged.portrait body{background:var(--bg)}
       </div>
       <p style="margin-top:26px"><button class="btn" type="button" id="toStart">← Back to the first page</button></p>
     </div>
-    <div class="bigstamp" id="bigstamp"><div class="stampbox">CLEARED</div><small>Employee 001 got paid on time. So did 300+ before them.</small></div>
+    <div class="bigstamp" id="bigstamp"><div class="stampbox">CLEARED</div><small>Employee 001 got paid on time. So did hundreds before them.</small></div>
   </div>
-  <footer><span>Juan Fernando · HC People Data Operations</span><span>Case file 01 · Exit Clearance · all names and numbers in demos are dummy</span></footer>
+  <footer><span>Juan Fernando · HC People Data Operations</span><span>Personal portfolio. Names, data and screens in the demos are fictional or illustrative, and impact figures are rounded.</span></footer>
 </section>
 
 <div class="morehint" id="moreHint" hidden>Scroll for more ↓</div>
@@ -922,7 +922,7 @@ function heal(){
   at(1000,()=>{ tb.rows[2].classList.remove('shift'); fix(3,5,'✓'); pains[2].classList.replace('lit','fixed'); });
   at(1500,()=>{ fix(1,2,'03-Jan-2099 · cleared'); fix(4,2,'10-Jan-2099 · cleared'); pains[3].classList.replace('lit','fixed'); });
   let n = +missed.textContent || 12;
-  const down = setInterval(()=>{ if (n <= 1){ clearInterval(down); missed.textContent = 'rare'; counterBox.classList.add('good'); missedTxt.textContent = 'sign-offs missed with the portal. The odd one is a PIC who skipped a reminder.'; return; } missed.textContent = --n; }, reduce ? 0 : 150);
+  const down = setInterval(()=>{ if (n <= 1){ clearInterval(down); missed.textContent = 'rare'; counterBox.classList.add('good'); missedTxt.textContent = 'follow-ups slipped with the portal. The odd one is a reminder someone skipped.'; return; } missed.textContent = --n; }, reduce ? 0 : 150);
   timers.push(down);
   at(2600,()=>{ cta.hidden = false; });
 }
@@ -947,7 +947,7 @@ const views = {
     <div class="mrow"><span>Employee 002<small>Units approved: A, D, E · waiting on B, C</small></span><span class="chip bad">Overdue 2 d</span></div>
     <div class="mrow"><span>Employee 003<small>Units approved: B, C · waiting on A, D, E</small></span><span class="chip warn">Due today</span></div>
     <div class="mrow"><span>Employee 001<small>All 5 units approved</small></span><span class="chip ok">Cleared</span></div>
-    <div><button class="mini ghost" type="button" tabindex="-1">Export for audit</button></div>`
+    <div><button class="mini ghost" type="button" tabindex="-1">Export report</button></div>`
 };
 const roleBtns = [...document.querySelectorAll('.role')];
 function showRole(r){ setTimeout(()=>{ if (typeof fitSlide === 'function' && slides[cur]) fitSlide(slides[cur]); }, 0); mock.innerHTML = badge + views[r]; mock.classList.remove('swap'); void mock.offsetWidth; mock.classList.add('swap'); roleBtns.forEach(b=>b.setAttribute('aria-pressed', b.dataset.r === r)); }
