@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=1440">
-<title>Exit Clearance Case File</title>
+<meta name="color-scheme" content="light">
+<title>Exit Clearance · Juan Fernando</title>
 <meta property="og:type" content="website">
-<meta property="og:title" content="Exit Clearance Case File · Juan Fernando">
-<meta property="og:description" content="How I turned employee offboarding from a spreadsheet hunt into a tracked, approved workflow. Interactive case study, dummy data only.">
+<meta property="og:title" content="From “Any update?” to “It's done.” · Juan Fernando">
+<meta property="og:description" content="How I turned employee offboarding from a spreadsheet chase into a tracked, approved workflow. Interactive case study, dummy data only.">
 <meta name="author" content="Juan Fernando">
 <meta name="description" content="Case study by Juan Fernando: an internal portal that turns employee offboarding into a tracked, approved and fully documented workflow.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,11 +20,11 @@
    COLOUR and TYPE: paper white, manila folder, ink black; stamp green = cleared, stamp red = overdue. Archivo + IBM Plex.
    LAYOUT: sticky checklist rail on the left that gets stamped as you scroll; each status is a full-height band. */
 :root{color-scheme:light;
-  --bg:light-dark(#fbfaf6,#16150f);--paper:light-dark(#ffffff,#1f1d16);--ink:light-dark(#1b1c1f,#f1eee4);
-  --muted:light-dark(#5d5f66,#b3ad9c);--line:light-dark(#e4e0d4,#353227);--manila:light-dark(#f2dca9,#4a3d1f);
-  --manila-2:light-dark(#e6c67f,#6b572a);--kraft:light-dark(#8a6a2c,#e0bd72);
-  --ok:light-dark(#1d7f55,#4fc38d);--ok-soft:light-dark(#dff1e7,#183427);
-  --bad:light-dark(#c8322f,#ff6b63);--bad-soft:light-dark(#fbe3e1,#3d1c1a);
+  --bg:#fbfaf6;--paper:#ffffff;--ink:#1b1c1f;
+  --muted:#5d5f66;--line:#e4e0d4;--manila:#f2dca9;
+  --manila-2:#e6c67f;--kraft:#8a6a2c;
+  --ok:#1d7f55;--ok-soft:#dff1e7;
+  --bad:#c8322f;--bad-soft:#fbe3e1;
   --display:"Archivo",system-ui,sans-serif;--sans:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
@@ -184,8 +185,8 @@ details.file[open] summary i::after{content:" ▴"}details.file:not([open]) summ
 .calls.in .cstamp{animation:thump .5s .7s both;transform-box:fill-box;transform-origin:center}
 .calls.in .pen{animation:wig 1.2s .9s ease-in-out 2;transform-box:fill-box;transform-origin:bottom left}@keyframes wig{50%{transform:rotate(-8deg) translateX(-4px)}}
 @media(max-width:760px){.cgrid{grid-template-columns:1fr}}
-.note-old{background:light-dark(#fff6c8,#3b3416);border-radius:4px;padding:24px 26px;transform:rotate(-1.2deg);box-shadow:0 10px 24px -14px rgba(0,0,0,.35);max-width:760px;position:relative}
-.note::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:24px;margin-left:-45px;background:light-dark(rgba(200,190,150,.55),rgba(120,110,80,.6));transform:rotate(2deg)}
+.note-old{background:#fff6c8;border-radius:4px;padding:24px 26px;transform:rotate(-1.2deg);box-shadow:0 10px 24px -14px rgba(0,0,0,.35);max-width:760px;position:relative}
+.note::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:24px;margin-left:-45px;background:rgba(200,190,150,.55);transform:rotate(2deg)}
 .note h3{font:800 22px/1.2 var(--display);margin-bottom:10px}.note p{font-size:16px}
 .split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:14px}
 .split b{display:block;font:600 13px var(--mono);color:var(--kraft);margin-bottom:6px}
@@ -300,7 +301,7 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
 .bbar{display:flex;align-items:center;gap:14px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--bg)}
 .bbar .dots{display:flex;gap:6px}.bbar .dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}
 .url{font:500 12.5px var(--mono);color:var(--muted);background:var(--paper);padding:4px 12px;border-radius:999px;border:1px solid var(--line)}
-.app{position:relative;background:light-dark(#f6f7f9,#17181b);font-size:13px;--rd:#3d4a5c;--rd2:#2b3441}
+.app{position:relative;background:#f6f7f9;font-size:13px;--rd:#3d4a5c;--rd2:#2b3441}
 .ahead{background:linear-gradient(90deg,var(--rd2),var(--rd));color:#fff;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 16px}
 .brand{display:flex;gap:10px;align-items:center}.logo{width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.15);display:grid;place-items:center}
 .brand b{font:800 15px var(--display);display:block}.brand small{font-size:11px;opacity:.9;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
@@ -313,7 +314,7 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;padding:14px 16px 4px}
 .kpi{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
 .kpi b{display:block;font:800 22px var(--display)}.kpi span{font-size:12px;color:var(--muted)}
-.kpi.act{border:1.5px solid #e8a23a;background:light-dark(#fff8eb,#2e2614)}.kpi.act b,.kpi.act span{color:#c0761a}
+.kpi.act{border:1.5px solid #e8a23a;background:#fff8eb}.kpi.act b,.kpi.act span{color:#c0761a}
 .abody{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px;padding:12px 16px 16px}
 .alist,.apanel{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:8px;align-content:start}
 .pt{font:700 15px var(--display)}
@@ -355,51 +356,7 @@ td.healed{background:var(--ok-soft);color:var(--ok);font-weight:600;transition:b
 .counter.good b{color:var(--ok)}
 .pain.fixed{border-color:var(--ok);background:var(--ok-soft)}
 
-/* ---------- Deck: one sheet per screen ---------- */
-html,body{height:100%;overflow:hidden}
-.tabsbar{position:fixed;top:0;left:0;right:0;height:64px;z-index:20;display:flex;align-items:flex-end;gap:18px;padding:0 clamp(12px,3vw,36px);background:var(--bg);border-bottom:2px solid var(--manila-2)}
-.casechip{display:grid;padding-bottom:10px;line-height:1.2}.casechip b{font:700 13px var(--mono);color:var(--kraft)}.casechip span{font:800 15px var(--display)}
-.ftabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
-.ftab{position:relative;display:flex;align-items:center;gap:8px;padding:9px 16px 10px;border:1.5px solid var(--line);border-bottom:0;border-radius:10px 10px 0 0;background:var(--paper);font-weight:600;font-size:14px;color:var(--muted);white-space:nowrap;min-height:40px}
-.ftab .tb{width:18px;height:18px;border-radius:4px;border:2px solid var(--line);display:grid;place-items:center;transition:.3s}
-.ftab .tb svg{width:11px;opacity:0;transform:scale(.4);transition:.35s cubic-bezier(.3,1.6,.5,1)}
-.ftab i{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--kraft);transition:width .4s}
-.ftab.done .tb{background:var(--ok);border-color:var(--ok)}.ftab.done .tb svg{opacity:1;transform:none}
-.ftab.cur{background:var(--manila);border-color:var(--manila-2);color:var(--ink);transform:translateY(2px)}
-.ftab.cur .tb{border-color:var(--ink)}
-.deck{position:fixed;top:64px;bottom:60px;left:0;right:0;overflow:hidden}
-.slide{position:absolute;inset:0;display:none;overflow-y:auto;overscroll-behavior:contain;min-height:0;justify-content:safe center;border-bottom:0;padding:clamp(18px,3vh,44px) clamp(20px,6vw,96px);background:var(--bg)}
-.slide.on{display:flex}
-.slide>*{flex-shrink:0}
-.slide.band{gap:22px}
-.slide .healbar{padding:10px 16px 12px}
-.slide.in-fwd{animation:pullIn .6s cubic-bezier(.2,.8,.2,1) both}
-.slide.in-back{animation:pullBack .5s cubic-bezier(.2,.8,.2,1) both}
-@keyframes pullIn{0%{transform:translate(70px,26px) rotate(2.2deg);box-shadow:-30px 0 60px -30px rgba(0,0,0,.35);opacity:.2}100%{transform:none;box-shadow:none;opacity:1}}
-@keyframes pullBack{0%{transform:translate(-60px,20px) rotate(-2deg);opacity:.2}100%{transform:none;opacity:1}}
 .h2s{font-size:clamp(28px,3vw,44px)}
-.morehint{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);z-index:5;font:600 12.5px var(--mono);color:var(--kraft);background:var(--manila);padding:6px 12px;border-radius:999px;pointer-events:none;animation:bob 1.6s ease-in-out infinite}
-.morehint[hidden]{display:none}@keyframes bob{50%{transform:translate(-50%,-4px)}}
-.dnav{position:fixed;left:0;right:0;bottom:0;height:60px;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 clamp(12px,3vw,36px);background:var(--bg);border-top:1px dashed var(--line)}
-.dlabel{font:500 13px var(--mono);color:var(--muted)}
-.dctl{display:flex;align-items:center;gap:6px;border:1.5px solid var(--line);border-radius:999px;padding:4px;background:var(--paper)}
-.dctl button{width:44px;height:40px;border-radius:999px;border:0;background:transparent;font-size:18px;font-weight:700}
-.dctl button:hover:not(:disabled){background:var(--manila)}.dctl button:disabled{opacity:.3;cursor:default}
-.dctl span{font:600 14px var(--mono);min-width:64px;text-align:center;font-variant-numeric:tabular-nums}
-.slide footer{margin-top:24px;padding:16px 0 0;border-top:1px dashed var(--line)}
-@media(max-width:1000px){.casechip{display:none}.ftab{padding:8px 10px;font-size:13px}.ftab:not(.cur) .tl{display:none}}
-@media(max-width:600px){.dlabel{display:none}.dnav{justify-content:center}}
-/* ---------- Fixed 1440x860 stage, scaled to the screen (wide screens only) ---------- */
-html.staged body{background:light-dark(#efece2,#0f0e0a)}
-html.staged .stage{position:absolute;left:0;top:0;width:1440px;height:860px;transform-origin:0 0;overflow:hidden;background:var(--bg);box-shadow:0 20px 60px -30px rgba(0,0,0,.35)}
-html.staged .tabsbar,html.staged .deck,html.staged .dnav{position:absolute}
-html.staged .deck{top:64px;bottom:60px}
-html.staged .slide{overflow:hidden}
-html.staged .slide>.fit{max-width:1360px;margin-inline:auto}
-html.staged .morehint{display:none}
-.fit{display:flex;flex-direction:column;gap:22px;width:100%}
-.slide.band{gap:0}
-
 #pillars{position:relative}
 .hand{position:absolute;width:46px;right:-10px;z-index:3;pointer-events:none;transition:top .5s cubic-bezier(.3,1.3,.5,1),opacity .3s;animation:tap 1.4s ease-in-out infinite}
 .hand.gone{opacity:0}
@@ -410,7 +367,6 @@ html.staged .morehint{display:none}
 .pill:not(.cleared) .st::after{content:"";position:absolute;inset:-4px;border-radius:999px;border:2px solid var(--bad);opacity:0;animation:chipPulse 1.8s ease-out infinite}
 @keyframes chipPulse{0%{opacity:.7;transform:scale(.9)}100%{opacity:0;transform:scale(1.25)}}
 .pill{cursor:pointer}.pill:active{transform:scale(.98)}
-
 .fb{display:grid;gap:14px}
 .fbhead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}.fbhead b{font:700 20px var(--display)}.fbhead span{font-size:15px;color:var(--muted)}
 .fbgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -462,82 +418,238 @@ html.staged.portrait body{background:var(--bg)}
 @media(prefers-reduced-motion:reduce){.slide.in-fwd,.slide.in-back{animation:none}}
 
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hl{background-size:100% 100%}.stamp{opacity:1;transform:rotate(-14deg)}.bigstamp .stampbox{opacity:1;transform:rotate(-12deg)}.flip .x,.cell s,.fin,.chips .c1,.chips .c2{opacity:0!important}.flip .y,.cell span,.fout,.chips .c3{opacity:1!important}}
+
+/* ================= v5: desk-to-desk story + chapters ================= */
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:clamp(18px,4vw,40px)}
+.form5 .dummy{position:static;display:inline-block}
+.top5{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top5 .row{display:flex;align-items:center;gap:20px;height:58px}
+.top5 .me{font:700 16px var(--display);white-space:nowrap}.top5 .me span{font:500 14px var(--sans);color:var(--muted);margin-left:8px}
+.route5{position:relative;display:flex;justify-content:space-between;align-items:center;margin-left:auto;width:min(620px,60%);height:58px}
+.route5::before{content:"";position:absolute;left:10px;right:10px;top:50%;height:3px;background:var(--line);border-radius:2px}
+.route5 .fill{position:absolute;left:10px;top:50%;height:3px;background:var(--ok);border-radius:2px;width:0;transition:width .5s}
+.route5 a{position:relative;z-index:1;display:grid;justify-items:center;gap:2px;text-decoration:none;color:var(--muted);font:600 12px var(--sans);padding-top:16px}
+.route5 a i{width:14px;height:14px;border-radius:4px;background:var(--paper);border:2px solid var(--line);transition:.3s;position:absolute;top:50%;margin-top:-7px}
+.route5 a b{font-weight:600;margin-top:20px;white-space:nowrap}
+.route5 a.seen i{background:var(--ok);border-color:var(--ok)}
+.route5 a.now{color:var(--ink)}.route5 a.now i{background:var(--manila);border-color:var(--kraft);transform:scale(1.25)}
+.rbar{height:3px;background:var(--kraft);width:0}
+/* hero v6 */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.hero6{display:flex;flex-direction:column;align-items:center;text-align:center;padding-block:clamp(48px,7vw,96px) clamp(30px,4vw,50px)}
+.who6{font-size:15px;color:var(--muted);padding:8px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--paper)}.who6 b{color:var(--ink)}
+.talk6{display:flex;align-items:center;justify-content:center;gap:clamp(10px,2vw,26px);margin:clamp(28px,4vw,46px) 0 clamp(22px,3vw,34px);width:100%}
+.bq6{position:relative;padding:clamp(14px,1.6vw,22px) clamp(18px,2.2vw,30px);border-radius:22px;font:900 clamp(28px,3.6vw,52px)/1.05 var(--display);text-align:left;white-space:nowrap}
+.bq6.bad{min-width:min(11.5em,46vw)}
+.bq6 small{display:block;font:600 13px var(--mono);letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.bq6.bad{background:#fbe3e1;color:#9e2522;transform:rotate(-2deg);border-bottom-left-radius:4px}.bq6.bad small{color:#c8322f}
+.bq6.good{background:#dcefe5;color:var(--ok);transform:rotate(1.5deg);border-bottom-right-radius:4px}.bq6.good small{color:var(--ok)}
+#askq{display:inline-block;transition:opacity .35s,transform .35s}#askq.out{opacity:0;transform:translateY(-8px)}
+.path6{position:relative;width:clamp(60px,9vw,130px);height:44px;flex:none}
+.path6 i{position:absolute;left:0;right:0;top:50%;border-top:3px dashed var(--line)}
+.path6 svg{position:absolute;top:50%;margin-top:-17px;left:0;animation:slide6 3.2s ease-in-out infinite}
+@keyframes slide6{0%{left:0;opacity:0}15%{opacity:1}80%{opacity:1}100%{left:calc(100% - 26px);opacity:0}}
+.lead6{font-size:clamp(18px,1.5vw,21px);color:var(--muted);max-width:40em}.lead6 strong{color:var(--ink)}
+.rib6{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;max-width:980px;margin-top:clamp(26px,3vw,40px);border-block:1.5px solid var(--line)}
+.rib6 div{padding:18px 12px;display:flex;flex-direction:column;gap:4px}.rib6 div+div{border-left:1.5px solid var(--line)}
+.rib6 b{font:900 clamp(20px,2vw,28px) var(--display)}.rib6 b.g{color:var(--ok)}.rib6 span{font-size:15px;color:var(--muted)}
+/* ending v7 */
+.end7{position:relative;overflow:hidden;display:block!important;text-align:center;min-height:min(92vh,820px);display:grid!important;place-items:center}
+.endin{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center}.endin .stops{justify-content:center}
+.endin .k{font:600 14px var(--mono);color:var(--kraft)}
+.endin h2{font-size:clamp(40px,5.6vw,80px);line-height:1.02;margin:12px 0 18px}.endin h2 span{color:var(--ok)}
+.endin p{font-size:clamp(18px,1.4vw,20px);color:var(--muted);max-width:34em}
+.ct7{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:30px}
+.ct7 div{background:var(--paper);border:1.5px solid var(--line);border-radius:16px;padding:14px 22px;text-align:left;width:min(360px,100%)}
+.ct7 small{display:block;font:500 13px var(--mono);color:var(--muted);margin-bottom:4px}
+.ct7 a{font:700 clamp(17px,1.5vw,21px) var(--display);color:var(--ink);text-decoration:none;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}.ct7 a:hover{text-decoration:underline}
+.top7{margin-top:30px;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid var(--ink);font-weight:700;color:var(--ink);text-decoration:none}.top7:hover{background:var(--ink);color:var(--bg)}
+.echo7 span{position:absolute;padding:10px 16px;border-radius:16px;background:#fbe3e1;color:#9e2522;font:800 clamp(15px,1.4vw,20px) var(--display);opacity:.0;white-space:nowrap;transition:background .5s,color .5s}
+.end7.go .echo7 span{animation:echo7 7s ease-in-out infinite}
+.end7.go .echo7 span:nth-child(2){animation-delay:.6s}.end7.go .echo7 span:nth-child(3){animation-delay:1.2s}.end7.go .echo7 span:nth-child(4){animation-delay:1.8s}.end7.go .echo7 span:nth-child(5){animation-delay:2.4s}
+@keyframes echo7{0%{opacity:0;transform:translateY(10px)}12%{opacity:.55;transform:none}45%{opacity:.55}55%{opacity:0;transform:scale(.9)}100%{opacity:0}}
+@media (max-width:760px){.echo7 span{font-size:13px}}
+/* ending v6 */
+.ch.end6{display:flex!important;flex-direction:column;align-items:center;text-align:center}.end6>*{margin-inline:auto}
+.endhd{display:flex;flex-direction:column;align-items:center;max-width:760px}.endhd .stops{justify-content:center}
+.endhd .k{font:600 14px var(--mono);color:var(--kraft)}.endhd h2{font-size:clamp(32px,3.8vw,52px);margin:8px 0 12px}.endhd p{font-size:clamp(18px,1.4vw,20px);color:var(--muted)}
+.card6{position:relative;width:min(640px,100%);margin-top:34px;background:var(--paper);border:1.5px solid var(--line);border-radius:18px;padding:22px 24px;text-align:left;box-shadow:0 30px 60px -36px rgba(0,0,0,.35)}
+.c6h{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}.c6h b{font:800 20px var(--display)}.c6h span{color:var(--muted);font-size:15px}
+.st6{position:absolute;right:20px;top:14px;font:900 20px var(--display);font-style:normal;letter-spacing:.08em;color:var(--ok);border:3px solid var(--ok);border-radius:6px;padding:2px 10px;transform:rotate(-8deg) scale(1.6);opacity:0;transition:transform .45s cubic-bezier(.3,1.6,.5,1),opacity .3s}
+.card6.in .st6{opacity:1;transform:rotate(-8deg) scale(1);transition-delay:.5s}
+.c6r{display:flex;justify-content:space-between;padding:9px 0;border-top:1px dashed var(--line);font-size:16px}.c6r span{color:var(--ok);font:600 14px var(--mono)}
+.c6you{margin:12px -10px -8px;padding:16px 18px;border-radius:14px;background:var(--manila);border:2px solid var(--kraft)}
+.c6l{font:600 14px var(--mono);color:var(--kraft);margin-bottom:8px}.c6l b{color:var(--ink)}
+.c6c{display:grid;grid-template-columns:84px minmax(0,1fr);gap:10px;align-items:baseline;padding:6px 0}
+.c6c small{font:500 13px var(--mono);color:var(--muted)}.c6c a{font:700 clamp(17px,1.5vw,20px) var(--display);color:var(--ink);text-decoration:none;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}.c6c a:hover{text-decoration:underline}
+.endfoot{margin-top:26px;color:var(--muted);font-style:italic}.endfoot a{font-style:normal;font-weight:700;color:var(--ink);margin-left:10px}
+@media (max-width:760px){.talk6{flex-direction:column}.path6{transform:rotate(90deg);height:30px}.rib6{grid-template-columns:1fr 1fr}.rib6 div:nth-child(3){border-left:0}.bq6{white-space:normal}.st6{top:-16px;right:10px}}
+/* hero */
+.hero5{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;padding-block:clamp(40px,6vw,80px)}
+.hero5 h1{font-size:clamp(36px,4.4vw,60px);font-weight:900;margin-bottom:18px}
+.hero5 p{font-size:clamp(18px,1.5vw,21px);color:var(--muted);max-width:31em}.hero5 p strong{color:var(--ink)}
+.chips5{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips5 span{padding:8px 14px;border-radius:999px;background:var(--paper);border:1.5px solid var(--line);font-size:15px}.chips5 b{font-family:var(--display)}
+.chips5 span.g b{color:var(--ok)}
+.go5{display:inline-flex;align-items:center;gap:10px;margin-top:22px;min-height:50px;padding:0 24px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}
+.go5:hover{background:var(--kraft)}
+.who5{display:flex;align-items:center;gap:12px;margin-top:22px;font-size:15px;color:var(--muted)}.who5 b{color:var(--ink)}
+.form5{position:relative;background:var(--paper);border:1.5px solid var(--line);border-radius:16px;padding:22px 22px 18px;box-shadow:0 30px 60px -36px rgba(0,0,0,.35);transform:rotate(-1.2deg)}
+.form5 h3{font:800 20px var(--display);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.form5 small{display:block;color:var(--muted);font-size:14px;margin:4px 0 14px}
+.sig5{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 0;border-top:1px dashed var(--line);font-size:16px}
+.sig5 b{font-weight:600}.sig5 i{height:2px;background:var(--line);display:block}
+.sig5 em{font:500 13px var(--mono);font-style:normal;color:var(--bad)}
+.sig5 em::after{content:"";animation:dots5 1.4s steps(4) infinite}
+@keyframes dots5{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
+.bub5{position:absolute;background:var(--ink);color:var(--bg);font-size:14px;font-weight:600;padding:8px 12px;border-radius:12px;white-space:nowrap;opacity:0;animation:bub5 9s infinite}
+.bub5::after{content:"";position:absolute;bottom:-6px;left:18px;border:6px solid transparent;border-top-color:var(--ink);border-bottom:0}
+.u1{top:-18px;right:8%;animation-delay:.5s}.u2{top:38%;left:-20px;animation-delay:3.5s}.u3{bottom:-16px;right:14%;animation-delay:6.5s}
+@keyframes bub5{0%,2%{opacity:0;transform:translateY(8px) scale(.9)}6%,28%{opacity:1;transform:none}32%,100%{opacity:0;transform:translateY(-6px)}}
+/* story stage */
+.story5{display:grid;border-top:1px dashed var(--line)}
+.story5>*{grid-area:1/1}
+.sstage{display:grid;grid-template-rows:auto auto;gap:14px;padding-block:clamp(20px,3vw,36px)}
+.mapcard{min-height:min(56vh,520px)}
+.ctl5{position:absolute;left:14px;right:14px;bottom:12px;display:flex;align-items:center;gap:12px}
+.ctl5 button{width:40px;height:40px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);font-size:13px;flex:none}
+.prog5{flex:1;display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.prog5 i{height:5px;border-radius:4px;background:var(--line);overflow:hidden}.prog5 i b{display:block;height:100%;width:0;background:var(--ink)}
+.prog5 i.done b{width:100%}.prog5 i.now b{animation:fill5 var(--dur,4.5s) linear forwards}.story5.paused .prog5 i.now b{animation-play-state:paused}
+@keyframes fill5{to{width:100%}}
+.mapcard{position:relative;background:var(--paper);border:1.5px solid var(--line);border-radius:22px;display:grid;place-items:center;overflow:hidden;padding:8px}
+.mapcard svg{width:100%;height:100%;max-height:100%}
+.mapcard>.dummy{position:absolute;top:12px;left:14px}
+.dotsnav{position:absolute;top:14px;right:16px;display:flex;gap:6px}
+.dotsnav button{width:12px;height:12px;padding:0;border:0;border-radius:50%;background:var(--line);transition:.3s}.dotsnav button.on{background:var(--ink);width:28px;border-radius:6px}
+.shint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);font:600 13px var(--mono);color:var(--kraft);background:var(--manila);padding:6px 12px;border-radius:999px;animation:bob5 1.6s ease-in-out infinite;transition:opacity .3s}
+@keyframes bob5{50%{transform:translate(-50%,-4px)}}
+.scap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 20px;align-items:center;background:var(--paper);border:1.5px solid var(--line);border-radius:18px;padding:16px 20px}
+.scap .n{font:600 14px var(--mono);color:var(--kraft)}.scap.bad .n{color:var(--bad)}.scap.good .n{color:var(--ok)}
+.scap h2{font-size:clamp(22px,2.4vw,34px);margin-top:4px}.scap p{font-size:17px;color:var(--muted);margin-top:4px}
+.scap .side{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.swap5{animation:capin 0.45s ease}@keyframes capin{from{opacity:0;transform:translateY(10px)}}
+.pay5{padding:7px 14px;border-radius:999px;background:var(--bad-soft);color:var(--bad);font:600 14px var(--mono);white-space:nowrap;transition:.4s}.pay5.ok{background:var(--ok-soft);color:var(--ok)}
+.spacer5{height:100svh}
+.mlbl{font:600 14px var(--sans);fill:var(--ink)}
+.tangle path{stroke:var(--bad);stroke-width:2.2;fill:none;stroke-dasharray:6 6;opacity:0;transition:opacity .5s}
+.route{stroke:var(--ok);stroke-width:6;fill:none;stroke-linecap:round;stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 1.4s ease}
+.merr,.chk,.mbell,.stampg,.q{opacity:0;transition:opacity .4s}
+.doc{transition:transform 1s cubic-bezier(.5,0,.2,1)}
+[data-s="2"] .tangle path,[data-s="3"] .tangle path{opacity:1}
+[data-s="2"] .doc{animation:chaos 4.8s ease-in-out infinite}
+[data-s="3"] .doc{transform:translate(270px,0)}[data-s="3"] .q,[data-s="3"] .merr{opacity:1}
+[data-s="4"] .route,[data-s="5"] .route,[data-s="6"] .route{stroke-dashoffset:0}
+[data-s="4"] .doc,[data-s="5"] .doc{animation:travel 4s ease-in-out infinite}
+[data-s="5"] .mbell{opacity:1}[data-s="5"] .mbell g{animation:ring5 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:top center}
+[data-s="5"] .chk,[data-s="6"] .chk{opacity:1}
+.chk:nth-child(2){transition-delay:.3s}.chk:nth-child(3){transition-delay:.6s}.chk:nth-child(4){transition-delay:.9s}.chk:nth-child(5){transition-delay:1.2s}
+[data-s="6"] .doc{transform:translate(500px,-60px) rotate(-8deg)}
+[data-s="6"] .stampg{opacity:1;animation:thump5 .5s .3s cubic-bezier(.2,1.4,.5,1) both;transform-box:fill-box;transform-origin:center}
+[data-s="6"] .coin{fill:var(--ok-soft)}
+@keyframes chaos{0%,100%{transform:translate(0,0)}15%{transform:translate(360px,-90px)}30%{transform:translate(90px,80px)}45%{transform:translate(270px,-70px)}60%{transform:translate(180px,90px)}75%{transform:translate(450px,-40px)}90%{transform:translate(90px,-80px)}}
+@keyframes travel{0%{transform:translate(0,0)}85%,100%{transform:translate(520px,0)}}
+@keyframes ring5{0%,50%,100%{transform:rotate(0)}10%{transform:rotate(16deg)}20%{transform:rotate(-14deg)}30%{transform:rotate(8deg)}}
+@keyframes thump5{0%{transform:scale(2.2) rotate(-12deg);opacity:0}100%{transform:scale(1) rotate(-12deg);opacity:1}}
+/* chapters */
+.ch{padding-block:clamp(56px,8vw,110px);border-top:1px dashed var(--line);display:grid;gap:26px}
+.chhead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start}
+.chno{width:64px;height:64px;border-radius:16px;background:var(--manila);display:grid;place-items:center;position:relative}
+.chno svg{width:40px}
+.chno b{position:absolute;right:-8px;top:-8px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg);font:700 13px var(--mono);display:grid;place-items:center}
+.stops{display:flex;align-items:center;gap:0;margin-bottom:10px}
+.stops i{width:22px;height:22px;border-radius:6px;border:2px solid var(--line);background:var(--paper);display:grid;place-items:center;position:relative}
+.stops i+i{margin-left:26px}.stops i+i::before{content:"";position:absolute;right:100%;top:50%;width:26px;height:2px;background:var(--line);margin-right:2px}
+.stops i.past{background:var(--ok);border-color:var(--ok)}.stops i.past+i::before,.stops i.past+i.past::before{background:var(--ok)}
+.stops i.on{background:var(--manila);border-color:var(--kraft);width:28px;height:28px}
+.q5{white-space:nowrap}.q5.g{color:var(--ok)}
+.chhead .k{font:600 14px var(--mono);color:var(--kraft)}.ch.bad .chhead .k{color:var(--bad)}.ch.good .chhead .k{color:var(--ok)}
+.chhead h2{font-size:clamp(30px,3.4vw,48px);margin:6px 0 10px}
+.chhead p{color:var(--muted);font-size:clamp(17px,1.4vw,19px);max-width:52em}.chhead p strong{color:var(--ink)}
+.duo5{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.sub5{font:700 21px var(--display);margin-top:8px}
+.codebtn{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:10px;border:0;background:var(--code,#1e1f24);color:#e9e7df;font:600 14px var(--mono);white-space:nowrap;justify-self:start}
+.codebtn[hidden]{display:none}.codebtn:hover{background:#000}
+.codebtn{max-width:100%;white-space:normal;text-align:left}
+.bigstamp{overflow:hidden}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}.reveal.in{opacity:1;transform:none}
+.end5{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.end5 .bigstamp{min-height:300px}.end5 .stampbox{font-size:clamp(30px,3.2vw,46px)!important}
+/* code viewer */
+.ov{position:fixed;inset:0;z-index:60;background:rgba(15,15,20,.55);display:grid;place-items:center;padding:18px}.ov[hidden]{display:none}
+.cv{width:min(820px,100%);max-height:88vh;display:flex;flex-direction:column;background:#1e1f24;color:#e9e7df;border-radius:16px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);animation:capin .3s ease}
+.cvh{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #33343b;font:600 14px var(--mono)}
+.cvh button{border:0;background:#33343b;color:#e9e7df;border-radius:8px;min-height:36px;padding:0 12px;font:600 13px var(--mono)}
+.cvnote{padding:10px 16px;font-size:13.5px;color:#a9a69b;border-bottom:1px solid #33343b}
+.cv pre{margin:0;padding:16px;overflow:auto;font:14px/1.6 var(--mono);tab-size:2;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.kw{color:#f0b35b}.st{color:#9fd39b}.cm{color:#7d7a72;font-style:italic}.fn{color:#8fbcef}
+.foot5{padding:28px clamp(16px,3vw,24px) 44px;border-top:1px dashed var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14.5px;color:var(--muted)}
+.results{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))!important}
+@media(max-width:900px){
+  .top5 .me span{display:none}.route5{width:auto;flex:1;margin-left:8px}.route5 a b{display:none}.route5 a.now b{display:block;position:absolute;top:30px}
+  .hero5,.duo5,.end5{grid-template-columns:1fr}
+  .scap{grid-template-columns:1fr;padding:14px 16px}.scap .side{flex-direction:row;align-items:center;justify-content:space-between}.scap p{font-size:15.5px}
+  .mapcard svg{height:auto}
+  .chhead{grid-template-columns:1fr}.chno{width:52px;height:52px}
+}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+#ch-res .res b{font-size:clamp(20px,1.7vw,26px);white-space:nowrap}
+.day{min-height:110px}
+.ct7 div{width:min(420px,100%)}.ct7 a{white-space:nowrap}@media(max-width:480px){.ct7 a{white-space:normal}}
+:root{color-scheme:light}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 </style>
 </head>
 <body>
-<div class="rotate" aria-hidden="true"><svg viewBox="0 0 48 48" width="120" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="15" y="6" width="18" height="32" rx="3"/><path d="M8 30a16 16 0 0 0 16 12M40 18A16 16 0 0 0 24 6"/><path d="M8 36v-6h6M40 12v6h-6"/></svg><span>Turn your phone sideways for a bigger view</span></div>
-<div class="stage" id="stage">
-<header class="tabsbar"><div class="casechip"><b>Case EC-0001</b><span>Employee 001</span></div><nav class="ftabs" aria-label="Case file sections"><button type="button" class="ftab" data-tab="submitted"><span class="tb"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tl">Submitted</span><i></i></button><button type="button" class="ftab" data-tab="pending"><span class="tb"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tl">Pending</span><i></i></button><button type="button" class="ftab" data-tab="stuck"><span class="tb"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tl">Stuck</span><i></i></button><button type="button" class="ftab" data-tab="progress"><span class="tb"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tl">In progress</span><i></i></button><button type="button" class="ftab" data-tab="approved"><span class="tb"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tl">Approved</span><i></i></button><button type="button" class="ftab" data-tab="closed"><span class="tb"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tl">Closed</span><i></i></button></nav></header>
-<main class="deck" id="deck">
+<header class="top5"><div class="wrap row">
+  <a class="me" href="#top" style="text-decoration:none;color:inherit">Juan Fernando<span>HC People Data Operations</span></a>
+  <nav class="route5" aria-label="Chapters"><span class="fill" id="rfill"></span>
+    <a href="#ch-why"><i></i><b>Why</b></a><a href="#ch-old"><i></i><b>The maze</b></a><a href="#ch-build"><i></i><b>New route</b></a><a href="#ch-live"><i></i><b>Portal</b></a><a href="#ch-res"><i></i><b>Payoff</b></a><a href="#ch-hi"><i></i><b>Say hi</b></a>
+  </nav>
+</div><div class="rbar" id="rbar"></div></header>
+<main id="top">
 
-<!-- ============ 1. SUBMITTED ============ -->
-<section class="band slide" id="submitted" data-tab="submitted" aria-labelledby="h-sub">
-  <div class="hero">
-    <div>
-      <span class="status">Case study · Exit Clearance Portal</span>
-      <h1 id="h-sub">One resignation. 11 sign-offs. 5 units. <span class="hl">Who's chasing?</span></h1>
-      <p class="tagline">Every exit, cleared on time. Nothing slips through.</p>
-      <p class="lead">I built the answer: an internal portal that turns offboarding from a spreadsheet hunt into a <strong>tracked, approved and fully documented workflow</strong>. Built solo, end to end, and it has handled <strong>hundreds of exits</strong> so far.</p>
-      <div class="stats">
-        <div><b>6 h → 3 min</b><span>weekly update work, now one bulk upload</span></div>
-        <div><b class="ok">10–15 → rare</b><span>follow-ups that slipped per cycle, before vs after</span></div>
-        <div><b>2 wks · $0</b><span>from idea to live, no new licences</span></div>
-      </div>
-      <div class="who"><div class="av">JF</div><div><b>Juan Fernando</b><span>HC People Data Operations · Bank Sinarmas</span></div></div>
-    </div>
-    <figure class="scene" style="margin:0">
-      <span class="dummy" style="top:6px;left:6px">DUMMY DATA</span>
-      <svg viewBox="0 0 520 420" role="img" aria-label="A case folder ticks off its checklist while an employee carrying a box walks out">
-        <!-- floor -->
-        <path class="ill" d="M10 396H510"/>
-        <!-- folder -->
-        <path class="manila2" d="M40 70h80l14 16h196v290H40z"/>
-        <rect class="manila" x="52" y="96" width="290" height="280" rx="6"/>
-        <rect class="paper" x="70" y="80" width="254" height="290" rx="4" stroke="var(--line)" stroke-width="1.5"/>
-        <text x="88" y="108" style="font:700 14px var(--display);fill:var(--ink)">Exit clearance · Employee 001</text>
-        <text x="88" y="126" class="row-t">ID 000123 · Unit A–E · 11 items</text>
-        <g id="rows"></g>
-        <g id="heroStamp" class="stamp">
-          <rect x="170" y="296" width="130" height="44" rx="6" fill="none" stroke="var(--ok)" stroke-width="3.5"/>
-          <text x="235" y="326" text-anchor="middle" style="font:900 22px var(--display);fill:var(--ok);letter-spacing:.06em">CLEARED</text>
-        </g>
-        <!-- door -->
-        <rect class="ill" x="420" y="236" width="70" height="160" rx="3"/>
-        <circle cx="478" cy="318" r="3.5" fill="var(--ink)"/>
-        <text x="455" y="228" text-anchor="middle" class="row-t">EXIT</text>
-        <!-- walker with box -->
-        <g class="walker">
-          <g transform="translate(330 300)">
-            <circle class="ill paper" cx="20" cy="0" r="12"/>
-            <path class="ill" d="M15 -1h.1M25 -1h.1M15 5q5 4 10 0"/>
-            <path class="ill" d="M20 12v34"/>
-            <g class="legs"><path class="ill" d="M20 46l-10 30M20 46l10 30"/></g>
-            <rect class="manila2" x="2" y="18" width="36" height="24" rx="2" stroke="var(--ink)" stroke-width="2.4"/>
-            <path class="ill" d="M2 26h36"/>
-          </g>
-        </g>
-        <!-- reminders flying -->
-        <g transform="translate(330 150)">
-          <g class="env"><rect class="paper" x="0" y="0" width="34" height="23" rx="3" stroke="var(--ink)" stroke-width="2.2"/><path class="ill" d="M2 3l15 10 15-10" stroke-width="2"/></g>
-          <g class="env e2"><rect class="paper" x="0" y="0" width="34" height="23" rx="3" stroke="var(--ink)" stroke-width="2.2"/><path class="ill" d="M2 3l15 10 15-10" stroke-width="2"/></g>
-          <g class="env e3"><rect class="paper" x="0" y="0" width="34" height="23" rx="3" stroke="var(--ink)" stroke-width="2.2"/><path class="ill" d="M2 3l15 10 15-10" stroke-width="2"/></g>
-        </g>
+<section class="wrap hero6" aria-labelledby="h1">
+  <span class="who6"><b>Juan Fernando</b> · HC People Data Operations · Bank Sinarmas</span>
+  <h1 id="h1" class="sr">From “Any update?” to “It's done.”</h1>
+  <div class="talk6" aria-hidden="true">
+    <div class="bq6 bad"><small>Before</small><span id="askq">Any update?</span></div>
+    <div class="path6"><i></i><svg viewBox="0 0 34 44" width="26"><rect x="2" y="2" width="30" height="40" rx="4" fill="#fff" stroke="#1b1c1f" stroke-width="3"/><path d="M9 14h16M9 22h16M9 30h10" stroke="#1b1c1f" stroke-width="3" stroke-linecap="round"/></svg></div>
+    <div class="bq6 good"><small>After</small><span>It's done.</span></div>
+  </div>
+  <p class="lead6">When someone resigns, <strong>5 teams</strong> must sign off before their final salary goes out. I built the portal that gets it done <strong>without anyone chasing anyone</strong>: tracked, approved and fully documented. Built solo, end to end.</p>
+  <div class="rib6">
+    <div><b>6 h → 3 min</b><span>weekly data updates</span></div>
+    <div><b class="g">10–15 → rare</b><span>slipped follow-ups per cycle</span></div>
+    <div><b>Hundreds</b><span>of exits handled</span></div>
+    <div><b>2 weeks · $0</b><span>to build</span></div>
+  </div>
+  <a class="go5" href="#story">Follow one file ↓</a>
+</section>
+
+<section class="story5" id="story" aria-label="The journey of one exit file, in six steps">
+  <div class="wrap sstage" id="sstage">
+    <div class="mapcard" id="map" data-s="1">
+      <span class="dummy">ILLUSTRATIVE</span>
+      <div class="dotsnav" id="dots"><button type="button" aria-label="Step 1"></button><button type="button" aria-label="Step 2"></button><button type="button" aria-label="Step 3"></button><button type="button" aria-label="Step 4"></button><button type="button" aria-label="Step 5"></button><button type="button" aria-label="Step 6"></button></div>
+      <svg viewBox="0 40 620 262" role="img" aria-label="A file travelling past five desks to the final salary">
+        <g class="tangle"><path d="M70 175 C 120 60, 260 60, 330 150"/><path d="M150 190 C 210 300, 380 300, 420 190"/><path d="M240 160 C 300 40, 480 60, 510 160"/><path d="M330 195 C 260 290, 140 280, 150 200"/><path d="M420 160 C 380 70, 220 80, 240 150"/><path d="M510 190 C 470 290, 300 300, 330 200"/></g>
+        <path class="route" d="M70 175 H 590"/><g><g transform="translate(118 150)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v24M56 20v24"/><text class="mlbl" x="32" y="66" text-anchor="middle">Team A</text></g><g transform="translate(208 150)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v24M56 20v24"/><text class="mlbl" x="32" y="66" text-anchor="middle">Team B</text></g><g transform="translate(298 150)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v24M56 20v24"/><text class="mlbl" x="32" y="66" text-anchor="middle">Team C</text></g><g transform="translate(388 150)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v24M56 20v24"/><text class="mlbl" x="32" y="66" text-anchor="middle">Team D</text></g><g transform="translate(478 150)"><rect x="0" y="0" width="64" height="20" rx="4" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><path class="ill" d="M8 20v24M56 20v24"/><text class="mlbl" x="32" y="66" text-anchor="middle">Approver</text></g></g><g><g class="chk"><circle cx="150" cy="128" r="13" fill="#1d7f55"/><path d="M144 128l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g class="chk"><circle cx="240" cy="128" r="13" fill="#1d7f55"/><path d="M234 128l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g class="chk"><circle cx="330" cy="128" r="13" fill="#1d7f55"/><path d="M324 128l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g class="chk"><circle cx="420" cy="128" r="13" fill="#1d7f55"/><path d="M414 128l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g class="chk"><circle cx="510" cy="128" r="13" fill="#1d7f55"/><path d="M504 128l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g></g><g class="mbell"><g transform="translate(176 92)"><path d="M10 2a2 2 0 0 1 2 2v1a6 6 0 0 1 4 5.6V15l2 3H2l2-3v-4.4A6 6 0 0 1 8 5V4a2 2 0 0 1 2-2z" fill="#f2dca9" stroke="#1b1c1f" stroke-width="1.8"/></g><g transform="translate(356 92)"><path d="M10 2a2 2 0 0 1 2 2v1a6 6 0 0 1 4 5.6V15l2 3H2l2-3v-4.4A6 6 0 0 1 8 5V4a2 2 0 0 1 2-2z" fill="#f2dca9" stroke="#1b1c1f" stroke-width="1.8"/></g><g transform="translate(446 92)"><path d="M10 2a2 2 0 0 1 2 2v1a6 6 0 0 1 4 5.6V15l2 3H2l2-3v-4.4A6 6 0 0 1 8 5V4a2 2 0 0 1 2-2z" fill="#f2dca9" stroke="#1b1c1f" stroke-width="1.8"/></g></g>
+        <g><g class="merr"><rect x="196" y="96" width="88" height="26" rx="13" fill="#fbe3e1" stroke="#c8322f"/><text x="240" y="114" text-anchor="middle" style="font:600 12px 'IBM Plex Mono',monospace;fill:#c8322f">#N/A</text></g><g class="merr"><rect x="282" y="56" width="96" height="26" rx="13" fill="#fbe3e1" stroke="#c8322f"/><text x="330" y="74" text-anchor="middle" style="font:600 12px 'IBM Plex Mono',monospace;fill:#c8322f">ID 1045?</text></g><g class="merr"><rect x="452" y="96" width="116" height="26" rx="13" fill="#fbe3e1" stroke="#c8322f"/><text x="510" y="114" text-anchor="middle" style="font:600 12px 'IBM Plex Mono',monospace;fill:#c8322f">date missed</text></g></g>
+        <text class="mlbl" x="44" y="232" text-anchor="middle">Resigns</text>
+        <circle class="coin" cx="590" cy="175" r="22" fill="#f2dca9" stroke="#1b1c1f" stroke-width="2.4"/><text x="590" y="181" text-anchor="middle" style="font:800 15px 'Archivo',sans-serif;fill:#1b1c1f">Rp</text><text class="mlbl" x="590" y="226" text-anchor="middle">Salary</text>
+        <g class="doc"><g transform="translate(28 150)"><rect x="0" y="0" width="34" height="44" rx="4" fill="#fff" stroke="#1b1c1f" stroke-width="2.4"/><path d="M7 12h20M7 20h20M7 28h13" stroke="#1b1c1f" stroke-width="2" stroke-linecap="round"/><g class="q"><circle cx="34" cy="0" r="11" fill="#c8322f"/><text x="34" y="5" text-anchor="middle" style="font:800 14px 'Archivo',sans-serif;fill:#fff">?</text></g></g></g>
+        <g class="stampg"><rect x="420" y="246" width="170" height="44" rx="6" fill="#fff" stroke="#1d7f55" stroke-width="3.5"/><text x="505" y="276" text-anchor="middle" style="font:900 22px 'Archivo',sans-serif;fill:#1d7f55;letter-spacing:.06em">CLEARED</text></g>
       </svg>
-      <figcaption class="cap">Eleven boxes. Five desks. One very patient folder.</figcaption>
-    </figure>
+      <div class="ctl5"><button type="button" id="storyBtn" aria-label="Pause">❚❚</button><div class="prog5" id="prog5"></div></div>
+    </div>
+    <div class="scap" id="scap"><div id="scapText"></div><div class="side"><span class="pay5" id="pay5">Salary on hold</span><button class="codebtn" type="button" id="stageCode" hidden>&lt;/&gt; View code</button></div></div>
   </div>
 </section>
 
-<!-- ============ 2. PENDING ============ -->
-<section class="band slide" id="pending" data-tab="pending" aria-labelledby="h-pen">
-  <div class="two">
-    <div>
-      <span class="status">Status: pending · 11 sign-offs</span>
-      <h2 id="h-pen">Leaving a company takes more paperwork than joining it.</h2>
-      <p class="lead">Before an employee's final pay can go out, eleven checkpoints across five units have to sign off. They fall into <strong>three kinds of risk</strong>. Miss one, and the final payment has to wait.</p>
-    </div>
-    <div>
-      <div class="pillars" id="pillars">
+<section class="wrap ch" id="ch-why">
+  <div class="chhead reveal"><div class="chno"><svg viewBox="0 0 40 40" class="ill"><circle cx="20" cy="20" r="13" fill="#fff"/><path d="M20 13v8M20 26v.5"/></svg><b>1</b></div><div><div class="stops"><i class="on"><svg viewBox="0 0 34 44" width="14"><rect x="2" y="2" width="30" height="40" rx="4" fill="#fff" stroke="#1b1c1f" stroke-width="4"/></svg></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><span class="k">Stop 1 of 6 · Why it matters</span><h2>Leaving a company takes more sign-offs than joining it.</h2><p>Before the final salary, <strong>11 checkpoints across 5 teams</strong> must clear, in three kinds of risk. Tap each one.</p></div></div>
+  <div class="duo5 reveal"><div class="pillars" id="pillars">
         <svg class="hand" id="hand" viewBox="0 0 40 46" aria-hidden="true"><path d="M14 22V7a3.5 3.5 0 0 1 7 0v11l2-.5a3.5 3.5 0 0 1 4 2.4l.3 1 1.7-.4a3.4 3.4 0 0 1 4 2.6l.5 2.2c1 4.6.3 9-2.2 12.8L29 42H14.5l-6.8-9.3a3.6 3.6 0 0 1 5.4-4.7L14 29z" fill="var(--paper)" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round"/><circle class="tapring" cx="17.5" cy="6" r="6" fill="none" stroke="var(--kraft)" stroke-width="2"/></svg>
         <button class="pill" type="button" aria-pressed="false">
           <span class="ic"><svg viewBox="0 0 26 26" class="ill" style="stroke-width:2"><rect x="5" y="11" width="16" height="11" rx="2"/><path d="M8 11V8a5 5 0 0 1 10 0v3"/></svg></span>
@@ -554,8 +666,7 @@ html.staged.portrait body{background:var(--bg)}
           <span><b>Money & benefits</b><span>Loans, advances and benefits settled before payroll runs.</span></span>
           <span class="st">To check</span>
         </button>
-      </div>
-      <div class="gate" id="gate" style="margin-top:18px">
+      </div><div class="gate" id="gate" style="margin-top:18px">
         <div class="gate-t"><span>Final pay · Employee 001</span><b id="gateTxt">On hold · 0 / 3 cleared</b></div>
         <svg viewBox="0 0 400 120" aria-hidden="true">
           <path class="ill" d="M10 104H390"/>
@@ -563,49 +674,31 @@ html.staged.portrait body{background:var(--bg)}
           <rect class="bar" x="168" y="44" width="160" height="14" rx="7" stroke="var(--ink)" stroke-width="2.4"/>
           <g class="coin"><circle cx="70" cy="76" r="22" class="manila" stroke="var(--ink)" stroke-width="2.4"/><text x="70" y="82" text-anchor="middle" style="font:800 17px var(--display);fill:var(--ink)">Rp</text></g>
         </svg>
-      </div>
-    </div>
-  </div>
+      </div></div>
 </section>
 
-<!-- ============ 3. STUCK ============ -->
-<section class="band slide" id="stuck" data-tab="stuck" aria-labelledby="h-stk">
-  <div class="stuck-top">
-    <div>
-      <span class="status red">Status: stuck · the old way</span>
-      <h2 id="h-stk">One shared sheet. Dozens of people. A lot of chasing.</h2>
-      <p class="lead">Every unit worked in the same spreadsheet. PICs had to keep checking it by hand, and the admin spent about <strong>6 hours a week</strong> reconciling it row by row.</p>
-    </div>
-    <div class="counter" id="counterBox"><b id="missed">0</b><span id="missedTxt">follow-ups slipped this cycle. A normal cycle had 10 to 15.</span></div>
-  </div>
-
-  <div class="sheetwrap" id="sheet">
+<section class="wrap ch bad" id="ch-old">
+  <div class="chhead reveal"><div class="chno"><svg viewBox="0 0 40 40" class="ill"><rect x="8" y="9" width="24" height="22" rx="2" fill="#fff"/><path d="M8 16h24M8 23h24M16 9v22M24 9v22"/></svg><b>2</b></div><div><div class="stops"><i class="past"></i><i class="on"><svg viewBox="0 0 34 44" width="14"><rect x="2" y="2" width="30" height="40" rx="4" fill="#fff" stroke="#1b1c1f" stroke-width="4"/></svg></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><span class="k">Stop 2 of 6 · The maze</span><h2>One shared sheet. Dozens of people. A lot of chasing.</h2><p>PICs kept checking it by hand, and the admin spent about <strong>6 hours a week</strong> reconciling it. Press play and watch a normal week.</p></div></div>
+  <div class="reveal"><div class="counter" id="counterBox"><b id="missed">0</b><span id="missedTxt">follow-ups slipped so far this cycle (a normal cycle: 10 to 15).</span></div></div>
+  <div class="reveal"><div class="sheetwrap" id="sheet">
     <span class="dummy" style="bottom:10px;right:12px">DUMMY DATA</span>
     <div class="sheetbar"><span class="dots"><i></i><i></i><i></i></span><span>clearance_tracker_FINAL_v7 (2).xlsx · shared with everyone</span><button class="btn" id="play" type="button" style="min-height:36px;font-size:13px">▶ Watch a normal week</button></div>
     <div class="grid"><table><thead><tr><th>Employee ID</th><th>Name</th><th>Last day</th><th>Unit A</th><th>Unit B</th><th>Unit C</th><th>Unit D</th><th>Unit E</th></tr></thead><tbody id="tb"></tbody></table></div>
     <span class="cur-tag" id="tag">PIC 07 is editing</span>
-    <div class="healbar"><button type="button" class="healbtn" id="healBtn" hidden>Now run the same week through the portal</button><a href="#progress" class="cta" id="cta" hidden>How? Keep scrolling ↓</a></div>
-  </div>
-
-  <div class="pains" id="pains">
+    <div class="healbar"><button type="button" class="healbtn" id="healBtn" hidden>Now run the same week through the portal</button><a href="#ch-build" class="cta" id="cta" hidden>See how I fixed it ↓</a></div>
+  </div></div>
+  <div class="reveal"><div class="pains" id="pains">
     <div class="pain"><b>IDs that lose their zeros</b><span>Employee 001045 quietly becomes 1045, and every lookup on it breaks.</span></div>
     <div class="pain"><b>Lookups that turn into #N/A</b><span>A fresh pull from the HR master and half a column stops matching.</span></div>
     <div class="pain"><b>Everyone in one file</b><span>Many people editing the same sheet meant entries could clash.</span></div>
     <div class="pain"><b>Dates that are easy to miss</b><span>Without a flag, follow-ups slipped until someone noticed.</span></div>
-  </div>
+  </div></div>
+  <button class="codebtn reveal" type="button" data-code="sync">&lt;/&gt; View code: how the data cleans itself</button>
 </section>
 
-
-<!-- ============ 4. IN PROGRESS ============ -->
-<section class="band slide" id="progress" data-tab="progress" aria-labelledby="h-pro">
-  <div class="two" style="align-items:start">
-    <div>
-      <span class="status">Status: in progress · the build</span>
-      <h2 id="h-pro">I didn't just build a tool. I redrew the process.</h2>
-      <p class="lead">Before writing a line of code, I sat with the people doing the work and asked one question: <strong>who should touch what, and when?</strong> The portal is that answer. Everyone sees only their part, managers approve in one go, and the admin sees the whole picture.</p>
-      <p class="hint pointer">Pick a role on the screen beside this, and watch what that person sees change. →</p>
-    </div>
-    <div class="mockwrap">
+<section class="wrap ch good" id="ch-build">
+  <div class="chhead reveal"><div class="chno"><svg viewBox="0 0 40 40" class="ill"><path d="M10 30l12-12M22 18l4-8 6 6-8 4z" fill="#fff"/><path d="M8 32l4-4"/></svg><b>3</b></div><div><div class="stops"><i class="past"></i><i class="past"></i><i class="on"><svg viewBox="0 0 34 44" width="14"><rect x="2" y="2" width="30" height="40" rx="4" fill="#fff" stroke="#1b1c1f" stroke-width="4"/></svg></i><i class=""></i><i class=""></i><i class=""></i></div><span class="k">Stop 3 of 6 · The new route</span><h2>I didn't just build a tool. I redrew the process.</h2><p>Everyone sees only their part, managers check and approve in one go, and the admin sees the whole picture. Switch roles on the screen.</p></div></div>
+  <div class="reveal"><div class="mockwrap">
       <div class="viewas"><span>Viewing as</span>
         <div class="roles" id="roles">
           <button class="role" type="button" aria-pressed="true" data-r="staff">Unit staff</button>
@@ -614,15 +707,9 @@ html.staged.portrait body{background:var(--bg)}
         </div>
       </div>
       <div class="mock" id="mock" aria-live="polite"><span class="dummy" style="top:-10px;right:14px">DUMMY DATA</span></div>
-    </div>
-  </div>
-
-</section>
-
-<section class="band slide" id="progress-demo" data-tab="progress" aria-labelledby="h-pro2">
-  <div><span class="status">Status: in progress · how it works</span>
-  <h2 id="h-pro2" class="h2s">Four things that changed the job.</h2></div>
-  <div class="player" id="player">
+    </div></div>
+  <p class="sub5 reveal">Four things that changed the job</p>
+  <div class="reveal"><div class="player" id="player">
     <div class="ptabs" role="tablist" aria-label="How it works">
       <button role="tab" type="button" class="ptab" aria-selected="true"><b>One upload, not 6 hours</b><span>The Excel bulk loader</span><i><u></u></i></button>
       <button role="tab" type="button" class="ptab" aria-selected="false"><b>Data that tidies itself</b><span>Syncing with the HR list</span><i><u></u></i></button>
@@ -675,35 +762,25 @@ html.staged.portrait body{background:var(--bg)}
         <div class="fx" style="--d:2.6s"><div class="fin"><b class="pr">Problem</b><p>Many people typing meant saving on every keystroke.</p></div><div class="fout"><b class="fi">Fix</b><p>It waits for a short pause, then saves once.</p></div></div>
       </div>
     </div>
-  </div>
-  <p class="techline">For the technical folks: Google Apps Script, Google Sheets, Gmail and SheetJS. No servers, no new licences, all inside the tools the bank already had.</p>
-
-</section>
-
-<section class="band slide" id="progress-calls" data-tab="progress" aria-labelledby="h-ai">
-  <span class="status">Status: in progress · the thinking</span>
-  <div class="calls" aria-labelledby="h-ai">
-    <div class="callshead"><h3 id="h-ai">The part no tool could do for me</h3><p>Every rule in this portal started as a business call I made.</p></div>
-    <div class="cgrid">
+  </div></div>
+  <div class="reveal" style="display:flex;gap:10px;flex-wrap:wrap"><button class="codebtn" type="button" data-code="save">&lt;/&gt; View code: auto-save</button><button class="codebtn" type="button" data-code="remind">&lt;/&gt; View code: reminders</button></div>
+  <p class="sub5 reveal">The part no tool could do for me</p>
+  <div class="reveal calls"><div class="cgrid">
       <div class="ccard"><svg viewBox="0 0 120 80" aria-hidden="true" class="ill"><rect x="10" y="14" width="100" height="56" rx="6" class="paper"/><path d="M43 14v56M77 14v56"/><rect x="44" y="15" width="32" height="54" class="manila"/><circle cx="60" cy="36" r="9" class="paper"/><circle cx="60" cy="36" r="3.5" fill="var(--ink)"/><path d="M52 52h16M52 58h12"/></svg>
         <b>Each unit sees only its own part</b><span class="pro">✓ No more overwriting each other</span></div>
       <div class="ccard"><svg viewBox="0 0 120 80" aria-hidden="true" class="ill"><rect x="38" y="34" width="44" height="34" rx="5" class="manila2"/><path d="M48 34v-8a12 12 0 0 1 24 0v8"/><circle cx="60" cy="50" r="4" fill="var(--ink)"/><g class="cstamp"><rect x="70" y="6" width="44" height="18" rx="3" fill="var(--paper)" stroke="var(--ok)"/><text x="92" y="19" text-anchor="middle" style="font:900 9px var(--display);fill:var(--ok);stroke:none">APPROVED</text></g></svg>
         <b>Locks only after the manager signs</b><span class="pro">✓ Staff can still add notes until then</span></div>
       <div class="ccard"><svg viewBox="0 0 120 80" aria-hidden="true" class="ill"><rect x="14" y="20" width="40" height="22" rx="11" fill="var(--bad-soft)" stroke="var(--bad)"/><text x="34" y="35" text-anchor="middle" style="font:800 11px var(--display);fill:var(--bad);stroke:none">No</text><path d="M58 31h10"/><path d="M64 26l5 5-5 5"/><rect x="72" y="14" width="40" height="52" rx="4" class="paper"/><path d="M79 26h26M79 34h22M79 42h24M79 50h14"/><path class="pen" d="M96 70l14-22 5 3-14 22-6 2z" fill="var(--manila-2)"/></svg>
         <b>A "No" always needs a reason</b><span class="pro">✓ Every open item comes with a reason</span></div>
-    </div>
-  </div>
+    </div></div>
+  <p class="techline reveal">For the technical folks: Google Apps Script, Google Sheets, Gmail and SheetJS. No servers and no new licences.</p>
 </section>
 
-<!-- ============ 5. APPROVED ============ -->
-<section class="band slide" id="approved" data-tab="approved" aria-labelledby="h-app">
-  <div class="apptop"><div>
-    <span class="status" style="color:var(--ok)">Status: approved · the results</span>
-    <h2 id="h-app" class="h2s">Same team. Same people. A very different week.</h2>
-  </div><div class="seg" role="group" aria-label="Portal view"><button type="button" aria-pressed="true" data-v="dash">Dashboard</button><button type="button" aria-pressed="false" data-v="inbox">Inbox</button><button type="button" aria-pressed="false" data-v="loader">Excel loader</button></div></div>
-  <div class="real">
+<section class="wrap ch good" id="ch-live">
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><div class="chhead reveal"><div class="chno"><svg viewBox="0 0 40 40" class="ill"><rect x="7" y="9" width="26" height="18" rx="2" fill="#fff"/><path d="M15 32h10M20 27v5"/></svg><b>4</b></div><div><div class="stops"><i class="past"></i><i class="past"></i><i class="past"></i><i class="on"><svg viewBox="0 0 34 44" width="14"><rect x="2" y="2" width="30" height="40" rx="4" fill="#fff" stroke="#1b1c1f" stroke-width="4"/></svg></i><i class=""></i><i class=""></i></div><span class="k">Stop 4 of 6 · The portal</span><h2>This is what a team manager sees.</h2><p>Click the tabs to look around.</p></div></div><div class="reveal"><div class="seg" role="group" aria-label="Portal view"><button type="button" aria-pressed="true" data-v="dash">Dashboard</button><button type="button" aria-pressed="false" data-v="inbox">Inbox</button><button type="button" aria-pressed="false" data-v="loader">Excel loader</button></div></div></div>
+  <div class="reveal"><div class="real">
     <div class="browser">
-      <div class="bbar"><span class="dots"><i></i><i></i><i></i></span><span class="url">Exit Clearance Portal · seen by a unit manager · dummy data</span></div>
+      <div class="bbar"><span class="dots"><i></i><i></i><i></i></span><span class="url">Exit Clearance Portal · manager view</span></div>
       <div class="app" id="app">
         <span class="dummy" style="top:70px;right:12px">DUMMY DATA</span>
         <header class="ahead">
@@ -736,101 +813,63 @@ html.staged.portrait body{background:var(--bg)}
           <div class="msg"><small>24-Nov-2099 · Read</small><p>Dear all teams,<br>Employee 052 (ID 000552) has <b>cancelled their resignation</b>. Please restore their access and benefits accordingly. Thank you.</p></div>
           <div class="msg"><small>02-Oct-2099 · Read</small><p>Dear all teams,<br>Employee 038 (ID 000538) has <b>cancelled their resignation</b>. Please adjust their access and rights. Thank you.</p></div></div></div>
         <div class="modal" id="mLoader" hidden><div class="mbox"><div class="mh"><b>Data loader (Excel upload)</b><span>×</span></div>
-          <p class="mp">Fill in clearance data for many employees at once with an Excel file. You only see the questions your role is allowed to answer.</p>
+          <p class="mp">One Excel file fills in many employees at once.</p>
           <div class="dl">⤓ 1. Download your Excel template</div>
           <div class="dz"><span class="xl">X</span><b>2. Drag & drop the Excel file here</b><small>or click to browse (.xlsx)</small></div></div></div>
       </div>
     </div>
-    <p class="hint">A simplified recreation for illustration: the features are real; the look, names, IDs, dates and counts are not. Labels translated from Bahasa Indonesia.</p>
-  </div>
+    <p class="hint">Recreation: real features, dummy data.</p>
+  </div></div>
 </section>
 
-<section class="band slide" id="approved-week" data-tab="approved" aria-labelledby="h-wk">
-  <div><span class="status" style="color:var(--ok)">Status: approved · the admin's week</span>
-  <h2 id="h-wk" class="h2s">Six hours of chasing, gone.</h2>
-  <p class="lead">Flip the switch to compare a normal week before and after the portal.</p></div>
-  <div class="week" id="week">
+<section class="wrap ch good" id="ch-res">
+  <div class="chhead reveal"><div class="chno"><svg viewBox="0 0 40 40" class="ill"><path d="M9 30V20M17 30V14M25 30V22M33 30V10" /></svg><b>5</b></div><div><div class="stops"><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="on"><svg viewBox="0 0 34 44" width="14"><rect x="2" y="2" width="30" height="40" rx="4" fill="#fff" stroke="#1b1c1f" stroke-width="4"/></svg></i><i class=""></i></div><span class="k">Stop 5 of 6 · The payoff</span><h2>Same team. Same people. A very different week.</h2><p>Flip the week. Then the numbers.</p></div></div>
+  <div class="reveal"><div class="week" id="week">
     <span class="dummy" style="top:-10px;right:14px">ILLUSTRATIVE</span>
     <div class="weekhead"><b style="font:700 17px var(--display)">The admin's week</b>
       <div class="seg" role="group" aria-label="Compare weeks"><button type="button" aria-pressed="true" data-w="before">Before</button><button type="button" aria-pressed="false" data-w="after">After</button></div></div>
     <div class="days" id="days"></div>
     <p class="total" id="total"></p>
-  </div>
-</section>
-
-<section class="band slide" id="approved-results" data-tab="approved" aria-labelledby="h-res">
-  <div><span class="status" style="color:var(--ok)">Status: approved · the numbers</span>
-  <h2 id="h-res" class="h2s">What changed, in numbers.</h2></div>
-  <div class="results">
-    <div class="res"><b>6 h → 3 min</b><span>weekly update work for the admin</span></div>
-    <div class="res"><b style="color:var(--ok)">10–15 → rare</b><span>follow-ups that slipped per cycle; the odd one now is a skipped reminder</span></div>
-    <div class="res"><b>Every PIC, one place</b><span>each unit seeing only its own part</span></div>
-    <div class="res"><b>2 weeks · $0</b><span>from first sketch to live, built solo</span></div>
-    <div class="res"><b>Hundreds</b><span>of exits handled through the portal so far</span></div>
-  </div>
-  <div class="fb">
-    <div class="fbhead"><b>What PICs told me after go-live</b><span>Paraphrased in my words, from conversations with PICs</span></div>
+  </div></div>
+  <div class="reveal"><div class="results">
+    <div class="res"><b>6 h → 3 min</b><span>weekly admin updates</span></div>
+    <div class="res"><b style="color:var(--ok)">10–15 → rare</b><span>slipped follow-ups</span></div>
+    <div class="res"><b>One place</b><span>for every PIC</span></div>
+    <div class="res"><b>2 weeks · $0</b><span>to build, solo</span></div>
+    <div class="res"><b>Hundreds</b><span>exits handled</span></div>
+  </div></div>
+  <div class="reveal"><div class="fb">
+    <div class="fbhead"><b>What PICs said</b><span>Paraphrased</span></div>
     <div class="fbgrid">
-      <div class="fbc"><svg viewBox="0 0 40 40" class="ill" aria-hidden="true"><circle cx="20" cy="20" r="14" class="manila"/><path d="M20 11v9l6 4"/></svg><b>Faster</b><p>Filling in their part takes minutes now, not a dig through a shared sheet.</p></div>
-      <div class="fbc"><svg viewBox="0 0 40 40" class="ill" aria-hidden="true"><path d="M20 6a3 3 0 0 1 3 3v1a9 9 0 0 1 6 8.5V25l3 4H8l3-4v-6.5A9 9 0 0 1 17 10V9a3 3 0 0 1 3-3z" class="manila"/><path d="M17 32a3 3 0 0 0 6 0"/></svg><b>Comes to them</b><p>Reminders and notes reach them, so they no longer have to keep checking.</p></div>
-      <div class="fbc"><svg viewBox="0 0 40 40" class="ill" aria-hidden="true"><rect x="9" y="7" width="22" height="27" rx="3" class="manila"/><path d="M14 15h12M14 21h12M14 27h7"/></svg><b>Easier to follow</b><p>Each PIC sees only their own items, so it's clear what's left to do.</p></div>
+      <div class="fbc"><svg viewBox="0 0 40 40" class="ill" aria-hidden="true"><circle cx="20" cy="20" r="14" class="manila"/><path d="M20 11v9l6 4"/></svg><b>Faster</b><p>Minutes, not a sheet hunt.</p></div>
+      <div class="fbc"><svg viewBox="0 0 40 40" class="ill" aria-hidden="true"><path d="M20 6a3 3 0 0 1 3 3v1a9 9 0 0 1 6 8.5V25l3 4H8l3-4v-6.5A9 9 0 0 1 17 10V9a3 3 0 0 1 3-3z" class="manila"/><path d="M17 32a3 3 0 0 0 6 0"/></svg><b>Comes to them</b><p>No more checking. Reminders find them.</p></div>
+      <div class="fbc"><svg viewBox="0 0 40 40" class="ill" aria-hidden="true"><rect x="9" y="7" width="22" height="27" rx="3" class="manila"/><path d="M14 15h12M14 21h12M14 27h7"/></svg><b>Easier to follow</b><p>Only their items. Clear what's left.</p></div>
     </div>
-  </div>
+  </div></div>
 </section>
 
-<!-- ============ 6. CLOSED ============ -->
-<section class="band slide" id="closed" data-tab="closed" aria-labelledby="h-clo">
-  <div class="closed">
-    <div>
-      <span class="status" style="color:var(--ok)">Status: closed</span>
-      <h2 id="h-clo">This case is closed. The conversation isn't.</h2>
-      <p class="lead">If you're working on messy processes in HR or operations, or you'd have built this differently, I'd genuinely like to hear about it.</p>
-      <div class="contacts">
-        <div class="contact"><span>Email</span><span class="em" id="emailText">juanfrndo1@gmail.com</span><button type="button" class="copy" id="copyEmail">Copy</button></div>
-        <div class="contact"><span>LinkedIn</span><a href="https://www.linkedin.com/in/juanfernando10" target="_blank" rel="noopener">linkedin.com/in/juanfernando10</a><span></span></div>
-      </div>
-      <p style="margin-top:26px"><button class="btn" type="button" id="toStart">← Back to the first page</button></p>
+<section class="ch end7" id="ch-hi">
+  <div class="wrap endin reveal">
+    <div class="stops"><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="on"><svg viewBox="0 0 34 44" width="14"><rect x="2" y="2" width="30" height="40" rx="4" fill="#fff" stroke="#1b1c1f" stroke-width="4"/></svg></i></div>
+    <span class="k">Stop 6 of 6 · Say hi</span>
+    <h2>The job is done.<br><span>The conversation isn't.</span></h2>
+    <p>Working on messy processes in HR or operations? Or would you have built this differently? I'd like to hear it.</p>
+    <div class="ct7">
+      <div><small>Email</small><a href="mailto:juanfrndo1@gmail.com">juanfrndo1@gmail.com</a></div>
+      <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/juanfernando10" target="_blank" rel="noopener">linkedin.com/in/juanfernando10</a></div>
     </div>
-    <div class="bigstamp" id="bigstamp"><div class="stampbox">CLEARED</div><small>Employee 001 got paid on time. So did hundreds before them.</small></div>
+    <a class="top7" href="#top">Back to top ↑</a>
   </div>
-  <footer><span>Juan Fernando · HC People Data Operations</span><span>Personal portfolio. Names, data and screens in the demos are fictional or illustrative, and impact figures are rounded.</span></footer>
 </section>
-
-<div class="morehint" id="moreHint" hidden>Scroll for more ↓</div>
 </main>
-<nav class="dnav" aria-label="Slide controls">
-  <span class="dlabel">Juan Fernando · Exit Clearance case file</span>
-  <div class="dctl"><button type="button" id="prevBtn" aria-label="Previous slide">←</button><span id="counter" aria-live="polite">01 / 10</span><button type="button" id="nextBtn" aria-label="Next slide">→</button></div>
-</nav>
-</div>
+<footer class="wrap foot5"><span>Juan Fernando · HC People Data Operations</span><span>Personal portfolio. Names, data and screens in the demos are fictional or illustrative, and impact figures are rounded.</span></footer>
 
+<div class="ov" id="ov" hidden><div class="cv" role="dialog" aria-modal="true" aria-labelledby="cvTitle">
+  <div class="cvh"><div id="cvTitle">file.gs</div><button type="button" id="cvClose">Close ✕</button></div>
+  <div class="cvnote" id="cvNote"></div><pre><code id="cvCode"></code></pre></div></div>
 <script>
 {
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-/* ---------- Hero folder checklist ---------- */
-const items = ['System access','Email & tools','Laptop returned','ID card returned','Locker & keys','Documents handed over','Loan balance','Cash advance','Benefits closed','Training bond','Final review'];
-const rows = document.getElementById('rows');
-rows.innerHTML = items.map((t,i)=>{
-  const y = 146 + i*14.5;
-  return `<g><rect x="88" y="${y-9}" width="10" height="10" rx="2" fill="none" stroke="var(--line)" stroke-width="1.5"/>
-  <path class="tick" d="M89.5 ${y-4}l3 3 5-6" stroke="var(--ok)" stroke-width="2" fill="none" stroke-linecap="round"/>
-  <text x="106" y="${y}" class="row-t">${t}</text></g>`;
-}).join('');
-const ticks = [...rows.querySelectorAll('.tick')];
-const stamp = document.getElementById('heroStamp');
-let heroTimer = null;
-function heroLoop(){
-  ticks.forEach(t=>t.classList.remove('on')); stamp.classList.remove('on');
-  if (reduce){ ticks.forEach(t=>t.classList.add('on')); stamp.classList.add('on'); return; }
-  let k = 0;
-  heroTimer = setInterval(()=>{
-    if (k < ticks.length){ ticks[k++].classList.add('on'); }
-    else { clearInterval(heroTimer); stamp.classList.add('on'); heroTimer = setTimeout(heroLoop, 3200); }
-  }, 380);
-}
-heroLoop();
-
 /* ---------- Pending: clear the three areas ---------- */
 const pills = [...document.querySelectorAll('.pill')];
 const gate = document.getElementById('gate'), gateTxt = document.getElementById('gateTxt');
@@ -936,7 +975,7 @@ const views = {
   staff: `<h3>Unit B · my checkpoints</h3><p class="sub">I only see the items my unit signs off.</p>
     <div class="mrow"><span>Laptop returned<small>Employee 001 · last day 31-Dec-2099</small></span><span class="chip ok">Yes</span></div>
     <div class="mrow"><span>ID card returned<small>Employee 001</small></span><span class="chip bad">No</span></div>
-    <p class="req">A "No" needs a reason before it can be saved: "Card lost, police report pending."</p>
+    <p class="req">A "No" needs a reason before it can be saved: "Card lost, replacement in progress."</p>
     <div><button class="mini" type="button" tabindex="-1">Save</button></div>`,
   mgr: `<h3>Unit B · my team's queue</h3><p class="sub">Managers don't just approve. They can check every answer and fill items in themselves.</p>
     <div class="mrow"><span>Employee 001<small>3 / 3 items done by staff · notes checked</small></span><span class="chip ok">Ready</span></div>
@@ -1015,98 +1054,76 @@ showWeek('before');
 
 
 
-/* ---------- Closed: copy email ---------- */
-const copyBtn = document.getElementById('copyEmail'), emailTxt = document.getElementById('emailText');
-copyBtn.addEventListener('click', async ()=>{
-  try { await navigator.clipboard.writeText(emailTxt.textContent); copyBtn.textContent = 'Copied'; }
-  catch(e){ const r = document.createRange(); r.selectNodeContents(emailTxt); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); copyBtn.textContent = 'Selected'; }
-  setTimeout(()=>copyBtn.textContent = 'Copy', 1600);
-});
-/* ---------- Deck: slides, folder tabs, keys, swipe ---------- */
-const slides = [...document.querySelectorAll('.slide')];
-slides.forEach(sl=>{ const f = document.createElement('div'); f.className = 'fit'; while (sl.firstChild) f.appendChild(sl.firstChild); sl.appendChild(f); });
-const stage = document.getElementById('stage'), SW = 1440, SH = 860;
-function fitStage(){
-  const W = innerWidth, H = innerHeight, staged = W >= 1000 && H >= 560;
-  document.documentElement.classList.toggle('staged', staged);
-  if (staged){
-    let w = SW, h = SH, sc;
-    let ty = 0;
-    const portrait = H > W;
-    if (portrait){ sc = W / SW; ty = Math.max(0, (H - SH * sc) / 2); }
-    else if (W / H >= SW / SH){ sc = H / SH; w = Math.round(W / sc); } else { sc = W / SW; h = Math.round(H / sc); }
-    document.documentElement.classList.toggle('portrait', portrait);
-    stage.style.width = w + 'px'; stage.style.height = h + 'px';
-    stage.style.transform = 'translate(0,' + ty + 'px) scale(' + sc + ')';
-  } else { stage.style.transform = ''; stage.style.width = ''; stage.style.height = ''; }
-  if (cur >= 0) fitSlide(slides[cur]);
-}
-function fitSlide(sl){
-  const f = sl.querySelector('.fit'); f.style.transform = ''; sl.style.justifyContent = '';
-  if (!document.documentElement.classList.contains('staged')) return;
-  const cs = getComputedStyle(sl), avail = sl.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom), h = f.scrollHeight;
-  if (h > avail + 1){ f.style.transformOrigin = 'top center'; f.style.transform = 'scale(' + (avail / h).toFixed(4) + ')'; sl.style.justifyContent = 'flex-start'; }
-}
-addEventListener('resize', fitStage); addEventListener('orientationchange', fitStage);
-const ftabs = [...document.querySelectorAll('.ftab')];
-const counter = document.getElementById('counter'), prevBtn = document.getElementById('prevBtn'), nextBtn = document.getElementById('nextBtn');
-const pad = n => String(n).padStart(2,'0');
-let cur = -1, autoPlayed = false;
-function go(i, dir){
-  i = Math.max(0, Math.min(slides.length - 1, i));
-  if (i === cur) return;
-  const back = dir === 'back' || (dir === undefined && i < cur);
-  if (cur >= 0) slides[cur].classList.remove('on','in-fwd','in-back');
-  const sl = slides[i]; cur = i;
-  sl.classList.add('on', back ? 'in-back' : 'in-fwd'); sl.scrollTop = 0; fitSlide(sl);
-  const tab = sl.dataset.tab, ti = ftabs.findIndex(t=>t.dataset.tab === tab);
-  ftabs.forEach((t,k)=>{
-    const ids = slides.map((x,n)=>x.dataset.tab === t.dataset.tab ? n : -1).filter(n=>n >= 0);
-    const last = ids[ids.length-1], first = ids[0];
-    t.classList.toggle('cur', k === ti);
-    t.classList.toggle('done', i > last || (t.dataset.tab === 'closed' && i === last));
-    t.querySelector('i').style.width = k === ti ? ((i - first + 1) / ids.length * 100) + '%' : '0';
-    if (k === ti) t.setAttribute('aria-current','step'); else t.removeAttribute('aria-current');
-  });
-  counter.textContent = pad(i+1) + ' / ' + pad(slides.length);
-  prevBtn.disabled = i === 0; nextBtn.disabled = i === slides.length - 1;
-  try { history.replaceState(null, '', '#' + sl.id); } catch(e){}
-  if (sl.id === 'pending'){ resetPills(); }
-  if (sl.id === 'stuck') resetStuck();
-  if (sl.id === 'progress'){ showRole('staff'); dropHands(document.getElementById('roles')); addHand(roleBtns.find(b=>b.dataset.r === 'mgr')); }
-  if (sl.id === 'approved') resetPortal();
-  if (sl.id === 'approved-week'){ showWeek('before'); addHand(document.querySelector('[data-w="after"]')); }
-  if (sl.id === 'closed'){ const bs = document.getElementById('bigstamp'); bs.classList.remove('on'); void bs.offsetWidth; bs.classList.add('on'); }
-  ftabs[ti].scrollIntoView({block:'nearest', inline:'nearest'});
-  checkMore();
-}
-const moreHint = document.getElementById('moreHint');
-function checkMore(){ const sl = slides[cur]; if (!sl) return; moreHint.hidden = !(sl.scrollHeight - sl.clientHeight > 8 && sl.scrollTop + sl.clientHeight < sl.scrollHeight - 24); }
-slides.forEach(sl=>sl.addEventListener('scroll', checkMore, {passive:true}));
-addEventListener('resize', checkMore);
-const step = d => go(cur + d, d < 0 ? 'back' : 'fwd');
-prevBtn.addEventListener('click', ()=>step(-1)); nextBtn.addEventListener('click', ()=>step(1));
-ftabs.forEach(t=>t.addEventListener('click', ()=>go(slides.findIndex(x=>x.dataset.tab === t.dataset.tab))));
-document.getElementById('toStart').addEventListener('click', ()=>go(0,'back'));
-document.addEventListener('keydown', e=>{
-  if (e.target.closest('input,textarea,select')) return;
-  if (['ArrowRight','PageDown'].includes(e.key)){ e.preventDefault(); step(1); }
-  if (['ArrowLeft','PageUp'].includes(e.key)){ e.preventDefault(); step(-1); }
-});
-let tx = null, ty = null;
-const deckEl = document.getElementById('deck');
-deckEl.addEventListener('touchstart', e=>{ tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, {passive:true});
-deckEl.addEventListener('touchend', e=>{
-  if (tx === null) return;
-  const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty; tx = null;
-  if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5 && !e.target.closest('.grid,.ftabs')) step(dx < 0 ? 1 : -1);
-}, {passive:true});
-function fromHash(){ const k = slides.findIndex(x=>'#' + x.id === location.hash); return k; }
-addEventListener('hashchange', ()=>{ const k = fromHash(); if (k >= 0 && k !== cur) go(k); });
-document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click', e=>{ const k = slides.findIndex(x=>'#' + x.id === a.getAttribute('href')); if (k >= 0){ e.preventDefault(); go(k,'fwd'); } }));
-fitStage();
-go(Math.max(0, fromHash()));
-if (document.fonts) document.fonts.ready.then(()=>fitSlide(slides[cur]));
+
+
+/* ---------- v5: story plays by itself ---------- */
+const STEPS=[null,
+ {n:'1 · The start',t:'Someone resigns. One file, five teams.',p:'Each team has to say "done" before the last salary goes out.',tone:''},
+ {n:'2 · The old way',t:'The file got passed around. A lot.',p:'One shared sheet, and the only way to know the status was to keep asking.',tone:'bad'},
+ {n:'3 · Where it broke',t:'Small mistakes, big delays.',p:'10 to 15 follow-ups slipped every cycle.',tone:'bad',code:'sync'},
+ {n:'4 · What I built',t:'One clear route instead of a maze.',p:'Each team sees only its part. The file moves on by itself.',tone:'good',code:'save'},
+ {n:'5 · No more chasing',t:'Reminders do the chasing now.',p:'Twice a week, automatically.',tone:'good',code:'remind'},
+ {n:'6 · The finish',t:'Approved. Salary goes out on time.',p:'Now see each stop up close ↓',tone:'good'}];
+const SDUR=2300;
+const story=document.getElementById('story'), map5=document.getElementById('map'), scap=document.getElementById('scap'), scapText=document.getElementById('scapText');
+const pay5=document.getElementById('pay5'), stageCode=document.getElementById('stageCode'), dotBtns=[...document.querySelectorAll('#dots button')];
+const prog5=document.getElementById('prog5'); prog5.innerHTML='<i><b></b></i>'.repeat(6); const bars=[...prog5.children];
+story.style.setProperty('--dur',SDUR+'ms');
+const storyBtn=document.getElementById('storyBtn');
+let cur5=0, timer5=null, playing=true, visible5=false;
+function setStep(n){ cur5=n; const s=STEPS[n];
+  map5.dataset.s=n; scap.className='scap '+s.tone;
+  scapText.innerHTML='<div class="swap5"><span class="n"></span><h2></h2><p></p></div>';
+  scapText.querySelector('.n').textContent=s.n; scapText.querySelector('h2').textContent=s.t; scapText.querySelector('p').textContent=s.p;
+  stageCode.hidden=!s.code; stageCode.dataset.code=s.code||'';
+  const done=n===6; pay5.classList.toggle('ok',done); pay5.textContent=done?'Salary released':'Salary on hold';
+  dotBtns.forEach((d,k)=>d.classList.toggle('on',k===n-1));
+  bars.forEach((b,k)=>{ b.classList.toggle('done',k<n-1); b.classList.remove('now'); });
+  void prog5.offsetWidth; bars[n-1].classList.add('now');
+  schedule(); }
+function schedule(){ clearTimeout(timer5); if(!playing||!visible5||reduce) return;
+  timer5=setTimeout(()=>{ if(cur5<6) setStep(cur5+1); else { playing=false; updBtn(); } }, SDUR); }
+function updBtn(){ storyBtn.textContent = playing ? '❚❚' : (cur5===6 ? '↺' : '▶'); storyBtn.setAttribute('aria-label', playing?'Pause':'Play'); story.classList.toggle('paused',!playing); }
+storyBtn.addEventListener('click',()=>{ if(!playing && cur5===6){ playing=true; updBtn(); setStep(1); return; } playing=!playing; updBtn(); if(playing){ setStep(cur5); } else clearTimeout(timer5); });
+dotBtns.forEach((d,k)=>d.addEventListener('click',()=>{ setStep(k+1); }));
+const vio=new IntersectionObserver(es=>es.forEach(e=>{ visible5=e.isIntersecting; story.classList.toggle('paused',!visible5||!playing); if(visible5) setStep(cur5||1); else clearTimeout(timer5); }),{threshold:.45});
+vio.observe(map5);
+setStep(1); clearTimeout(timer5);
+
+/* ---------- v5: code viewer (view only) ---------- */
+const CODE={"sync": {"file": "SyncPipeline.gs", "note": "Excerpt from the real project. Sheet names translated, some lines trimmed for length.", "code": "// Runs automatically whenever the HR resignation list changes\nfunction onSpreadsheetChangeSync(e) {\n  syncSourceToDatabase();\n}\n\nfunction syncSourceToDatabase() {\n  const ss = SpreadsheetApp.getActiveSpreadsheet();\n  const source = ss.getSheetByName(\"Source\");\n  const database = ss.getSheetByName(\"Database\");\n\n  // Index every Employee ID already in the database by its row\n  const existing = new Map();\n  database.getRange(3, 1, database.getLastRow() - 2, 6).getValues()\n    .forEach((row, index) => {\n      let id = String(row[1]).trim();\n      if (id.startsWith(\"'\")) id = id.substring(1);   // keep leading zeros as text\n      if (id !== \"\") existing.set(id, { rowIndex: index + 3 });\n    });\n\n  const rows = source.getRange(1, 1, source.getLastRow(), 6).getValues();\n  for (let i = 0; i < rows.length; i++) {\n    let id = String(rows[i][1]).trim();\n    if (id.startsWith(\"'\")) id = id.substring(1);\n\n    // Skip empty IDs and broken #N/A lookups until the source is fixed\n    if (id !== \"\" && id !== \"#N/A\") {\n      if (existing.has(id)) {\n        // Known employee: refresh name, last day and branch,\n        // without touching the clearance columns\n      } else {\n        // New resignation: add it as a new case\n      }\n    }\n  }\n}"}, "save": {"file": "Index.html", "note": "Excerpt from the real project. A note is saved 800 ms after the user stops typing, so many people typing at once do not flood the server.", "code": "// Save a note shortly after the user stops typing (debounce)\nclearTimeout(noteTimeout);\nnoteTimeout = setTimeout(() => {\n  google.script.run.updateCellAndSummary(\n    parseInt(rowNum), qKey, currentStatus, noteVal\n  );\n}, 800);"}, "remind": {"file": "SendEmailReminder.gs", "note": "Excerpt from the real project. Comments translated from Bahasa Indonesia.", "code": "function setupReminderTriggers() {\n  // Remove any old schedule first, so reminders are never sent twice\n  const triggers = ScriptApp.getProjectTriggers();\n  for (let i = 0; i < triggers.length; i++) {\n    if (triggers[i].getHandlerFunction() === \"sendReminderEmail\") {\n      ScriptApp.deleteTrigger(triggers[i]);\n    }\n  }\n\n  // Every Tuesday at 17:00\n  ScriptApp.newTrigger(\"sendReminderEmail\")\n    .timeBased()\n    .onWeekDay(ScriptApp.WeekDay.TUESDAY)\n    .atHour(17)\n    .create();\n\n  // Every Friday at 17:00\n  ScriptApp.newTrigger(\"sendReminderEmail\")\n    .timeBased()\n    .onWeekDay(ScriptApp.WeekDay.FRIDAY)\n    .atHour(17)\n    .create();\n}"}};
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+function hl(src){ return esc(src).split('\n').map(line=>{ const ci=line.indexOf('//'); let code=ci>=0?line.slice(0,ci):line; const com=ci>=0?line.slice(ci):'';
+  code=code.replace(/("[^"]*"|'[^']*')/g,m=>'<span class="st">'+m+'</span>').replace(/\b(function|const|let|if|else|for|return|new)\b/g,'<span class="kw">$1</span>').replace(/\b([a-zA-Z_]\w*)(?=\()/g,'<span class="fn">$1</span>');
+  return code+(com?'<span class="cm">'+com+'</span>':''); }).join('\n'); }
+const ov=document.getElementById('ov'), cvCode=document.getElementById('cvCode'); let lastCodeBtn=null;
+document.addEventListener('click',e=>{ const b=e.target.closest('.codebtn'); if(!b) return; const c=CODE[b.dataset.code]; if(!c) return; lastCodeBtn=b;
+  document.getElementById('cvTitle').textContent=c.file; document.getElementById('cvNote').textContent=c.note; cvCode.innerHTML=hl(c.code); ov.hidden=false; document.getElementById('cvClose').focus(); });
+function closeCv(){ ov.hidden=true; if(lastCodeBtn) lastCodeBtn.focus(); }
+document.getElementById('cvClose').addEventListener('click',closeCv);
+ov.addEventListener('click',e=>{ if(e.target===ov) closeCv(); });
+addEventListener('keydown',e=>{ if(e.key==='Escape'&&!ov.hidden) closeCv(); });
+['copy','cut','contextmenu','selectstart','dragstart'].forEach(ev=>ov.addEventListener(ev,e=>e.preventDefault()));
+
+/* ---------- v5: chapters route, reveal, reading bar ---------- */
+const chs=[...document.querySelectorAll('.ch')], rlinks=[...document.querySelectorAll('.route5 a')], rfill=document.getElementById('rfill'), rbar=document.getElementById('rbar');
+const rio=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); rio.unobserve(e.target); } }),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>rio.observe(el));
+let stamped=false;
+function onScroll(){ const m=document.documentElement.scrollHeight-innerHeight; rbar.style.width=(m>0?scrollY/m*100:0)+'%';
+  const y=scrollY+innerHeight*.4; let c=-1; chs.forEach((el,k)=>{ if(el.offsetTop<=y) c=k; });
+  rlinks.forEach((a,k)=>{ a.classList.toggle('now',k===c); a.classList.toggle('seen',k<c); });
+  rfill.style.width = c<0 ? '0' : 'calc((100% - 20px) * ' + (c/(rlinks.length-1)) + ')';
+  }
+addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+/* ---------- v6: hero question cycles ---------- */
+(()=>{ const q=document.getElementById('askq'), L=['Any update?','Checked it yet?','Where is it now?']; let i=0;
+ if(reduce) return; setInterval(()=>{ q.classList.add('out'); setTimeout(()=>{ i=(i+1)%L.length; q.textContent=L[i]; q.classList.remove('out'); },350); },2600); })();
+/* ---------- v5: every demo starts in its "before" state ---------- */
+resetPills(); resetStuck(); resetPortal();
+showWeek('before'); addHand(document.querySelector('[data-w="after"]'));
+addHand(roleBtns.find(b=>b.dataset.r==='mgr'));
 }
 </script>
 </body>
