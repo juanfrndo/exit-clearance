@@ -1,6 +1,6 @@
 # From "Any update?" to "It's done."
 
-An interactive case study of an internal offboarding portal I built solo. Every exit needs sign-offs from five teams before the final salary goes out; this moved the work from one shared spreadsheet and endless follow-ups into a tracked, approved and fully documented workflow.
+An interactive case study of an internal offboarding portal I built solo. Every exit needs sign-offs from five teams before the final settlement is released; this moved the work from one shared spreadsheet and endless follow-ups into a tracked, approved and fully documented workflow.
 
 **View it live:** https://juanfrndo.github.io/exit-clearance/
 
