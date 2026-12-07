@@ -226,6 +226,8 @@ body.dark .rail .me b,body.dark .rail li a.now{color:var(--stone)}body.dark .rai
 .quotes li{display:flex;flex-direction:column;gap:12px;padding-top:20px;border-top:2px solid var(--ink)}
 .quotes b{font-size:clamp(26px,2.4vw,36px);line-height:1.1;letter-spacing:-.02em}
 .quotes span{font-size:17px;color:var(--muted)}
+.proof{display:flex;flex-direction:column;gap:2px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.proof em{font-style:normal;font-size:22px;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
 
 /* 10 end */
 .end{background:var(--ink);color:var(--stone);grid-template-columns:1fr}
@@ -306,7 +308,8 @@ body.dark .rail .me b,body.dark .rail li a.now{color:var(--stone)}body.dark .rai
  .day{min-height:46px;padding:8px 0}.day span{font-size:13px;padding:4px 8px}
  /* feedback */
  .fb{justify-content:flex-start}
- .quotes{grid-template-columns:1fr;gap:16px}.quotes li{padding-top:12px;gap:6px}.quotes b{font-size:24px}.quotes span{font-size:15px}
+ .quotes{grid-template-columns:1fr;gap:14px}.quotes li{padding-top:10px;gap:4px}.quotes b{font-size:22px}.quotes span{font-size:14.5px}
+ .proof{flex-direction:row;align-items:baseline;gap:8px;padding-top:8px;margin-top:6px;font-size:13px}.proof em{font-size:17px}
  /* end */
  .end{justify-content:center}
  .end h2{font-size:clamp(36px,10.4vw,44px)}
@@ -391,14 +394,14 @@ body.dark .rail .me b,body.dark .rail li a.now{color:var(--stone)}body.dark .rai
  <dl class="res dk">
   <div><dt>Weekly data updates</dt><dd>6 hours → 3 min</dd></div>
   <div><dt>Follow-ups that slipped each cycle</dt><dd>10–15 → rare</dd></div>
-  <div><dt>Every PIC in one place</dt><dd>1 portal</dd></div>
+  <div><dt>Units working in one portal</dt><dd>5 units</dd></div>
   <div><dt>Exits handled so far</dt><dd>Hundreds</dd></div></dl></div><div class="vis"><div class="fitbox"><div class="panel week"><div class="seg" id="wseg"><button type="button" data-w="before" class="on">Before</button><button type="button" data-w="after">After</button></div>
   <div class="days" id="days"></div><p class="tot" id="tot"></p></div><p class="note">Illustrative week.</p></div></div></section><section class="scene fb" id="s9" data-ch="9" aria-label="What PICs said">
  <div class="txt"><h2>What PICs told me after go-live.</h2><p>Paraphrased in my words, from conversations with the people in charge in each unit.</p></div>
  <div class="vis"><div class="fitbox"><ol class="quotes">
-  <li><b>It's faster.</b><span>Filling in their part takes minutes, not a hunt through a shared sheet.</span></li>
-  <li><b>It comes to them.</b><span>Reminders and notes reach them, so they stop checking.</span></li>
-  <li><b>It's easier to follow.</b><span>They see only their own items, so it's clear what's left.</span></li></ol></div></div>
+  <li><b>It's faster.</b><span>Filling in their part takes minutes, not a hunt through a shared sheet.</span><p class="proof"><em>6 hours → 3 min</em>weekly data updates</p></li>
+  <li><b>It comes to them.</b><span>Reminders and notes reach them, so they stop checking.</span><p class="proof"><em>10–15 → rare</em>follow-ups slipped per cycle</p></li>
+  <li><b>It's easier to follow.</b><span>They see only their own items, so it's clear what's left.</span><p class="proof"><em>5 units, one portal</em>each sees only its own items</p></li></ol></div></div>
 </section><section class="scene end" id="s10" data-ch="10" aria-label="Say hello">
  <div class="txt">
   <h2>The job is done.<br>The conversation isn't.</h2>
